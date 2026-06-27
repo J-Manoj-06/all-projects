@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #08090c;
+  --color-accent: #f59e0b;
+}
+
+:root {
+  font-family: Manrope, sans-serif;
+  color-scheme: dark;
+  background-color: #08090c;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(245, 158, 11, 0.09), transparent 35%),
+    radial-gradient(circle at 85% 15%, rgba(245, 158, 11, 0.06), transparent 40%),
+    #08090c;
+  color: #e8ecf3;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Sora, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+a {
+  text-decoration: none;
+}

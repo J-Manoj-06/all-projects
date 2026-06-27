@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Raja Jawli And Readymades in Madurantakam, Tamil Nadu. Premium textile showroom with sarees, veshti, men, women, and kids collections." />
+  <meta name="theme-color" content="#5a0f1c" />
+  <title>Raja Jawli And Readymades | Fashion for Every Generation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo">Raja Jawli <span>And Readymades</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navList">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list" id="navList">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <p class="hero-tag">Madurantakam, Tamil Nadu</p>
+        <h1>Raja Jawli And Readymades</h1>
+        <p class="hero-subtitle">Fashion for Every Generation</p>
+        <p class="hero-text">
+          Traditional Tamil elegance meets modern fashion collections for men, women, kids, and festive family shopping.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">View Collections</a>
+          <a href="#location" class="btn btn-ghost">Visit Store</a>
+        </div>
+      </div>
+      <div class="floating-chip chip-1">Pattu Sarees</div>
+      <div class="floating-chip chip-2">Wedding Veshti</div>
+      <div class="floating-chip chip-3">Family Fashion</div>
+    </section>
+
+    <section class="section categories" id="categories">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Explore Every Style</p>
+          <h2>Fashion Categories</h2>
+          <p>Discover a complete range of traditional Tamil wear and modern readymade garments for every age and occasion.</p>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section products" id="products">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Live Product Showcase</p>
+          <h2>Showroom Catalog</h2>
+          <p>Browse our large display of premium and budget-friendly garments. Use filters and search for faster discovery.</p>
+        </div>
+
+        <div class="filter-panel reveal">
+          <div class="filter-buttons" id="filterButtons" aria-label="Product filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="men">Men</button>
+            <button class="filter-btn" data-filter="women">Women</button>
+            <button class="filter-btn" data-filter="kids">Kids</button>
+            <button class="filter-btn" data-filter="traditional">Traditional</button>
+            <button class="filter-btn" data-filter="festival">Festival</button>
+            <button class="filter-btn" data-filter="formal">Formal</button>
+            <button class="filter-btn" data-filter="casual">Casual</button>
+            <button class="filter-btn" data-filter="premium">Premium</button>
+          </div>
+          <div class="search-wrap">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input type="search" id="productSearch" placeholder="Search saree, veshti, shirt, kurti, wedding, kids..." aria-label="Search products" />
+          </div>
+        </div>
+
+        <div class="results-row reveal">
+          <p id="resultsInfo">Showing all products</p>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="section featured" id="featured">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Highlighted Picks</p>
+          <h2>Featured Collections</h2>
+          <p>Curated themes for weddings, temple functions, festivals, and stylish family outfits.</p>
+        </div>
+
+        <div class="featured-grid">
+          <article class="featured-card reveal" style="--bg:url('https://images.unsplash.com/photo-1604176424472-17cd740f74e9?auto=format&fit=crop&w=1800&q=80')">
+            <div>
+              <h3>Tamil Traditional Collection</h3>
+              <p>Classic veshti, silk sarees, temple-ready looks, and heritage styling.</p>
+              <a href="#products" class="btn btn-secondary">Explore Now</a>
+            </div>
+          </article>
+          <article class="featured-card reveal" style="--bg:url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=80')">
+            <div>
+              <h3>New Arrivals</h3>
+              <p>Fresh seasonal designs and trending silhouettes for all generations.</p>
+              <a href="#products" class="btn btn-secondary">Shop Trends</a>
+            </div>
+          </article>
+          <article class="featured-card reveal promo-glow" style="--bg:url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1800&q=80')">
+            <div>
+              <h3>Best Sellers</h3>
+              <p>Customer-favorite styles with quality fabrics and easy pricing.</p>
+              <a href="#products" class="btn btn-secondary">View Best Sellers</a>
+            </div>
+          </article>
+          <article class="featured-card reveal" style="--bg:url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1800&q=80')">
+            <div>
+              <h3>Wedding Collection</h3>
+              <p>Grand pattu sarees, groom wear, and occasion-ready ethnic sets.</p>
+              <a href="#products" class="btn btn-secondary">Plan Wedding Looks</a>
+            </div>
+          </article>
+          <article class="featured-card reveal promo-glow" style="--bg:url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1800&q=80')">
+            <div>
+              <h3>Festival Special Collection</h3>
+              <p>Pongal and Deepavali colors crafted for joyful family celebrations.</p>
+              <a href="#products" class="btn btn-secondary">See Festival Picks</a>
+            </div>
+          </article>
+          <article class="featured-card reveal" style="--bg:url('https://images.unsplash.com/photo-1615887023541-6453f0b151e3?auto=format&fit=crop&w=1800&q=80')">
+            <div>
+              <h3>Family Matching Collection</h3>
+              <p>Coordinated ethnic and modern outfits for memorable occasions.</p>
+              <a href="#products" class="btn btn-secondary">Build Family Set</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Store Moments</p>
+          <h2>Showroom Gallery</h2>
+          <p>Colorful displays, elegant fabrics, festive styling, and modern fashion corners from our textile world.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=1200&q=80" alt="Textile showroom interior" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Showroom+Image';" /><figcaption>Showroom Interior</figcaption></figure>
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=1200&q=80" alt="Folded shirt stack display" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Fashion+Image';" /><figcaption>Folded Shirt Stacks</figcaption></figure>
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=80" alt="Traditional saree section" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Saree+Display';" /><figcaption>Saree Display</figcaption></figure>
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80" alt="Women fashion collection" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Women+Fashion';" /><figcaption>Women Fashion</figcaption></figure>
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=80" alt="Men's casual and formal wear" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Mens+Wear';" /><figcaption>Men's Wear Zone</figcaption></figure>
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1200&q=80" alt="Mannequin fashion display" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Display+Image';" /><figcaption>Mannequin Display</figcaption></figure>
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1602810319428-019690571b5b?auto=format&fit=crop&w=1200&q=80" alt="Colorful textile fabrics" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Textile+Image';" /><figcaption>Colorful Textiles</figcaption></figure>
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1612423284934-2850a4ea6b0f?auto=format&fit=crop&w=1200&q=80" alt="Festive ethnic outfits" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Festive+Wear';" /><figcaption>Festive Outfits</figcaption></figure>
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=80" alt="Formal shirts and blazers" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Formal+Fashion';" /><figcaption>Formal Fashion</figcaption></figure>
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=1200&q=80" alt="Family shopping in fashion store" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Family+Shopping';" /><figcaption>Family Shopping</figcaption></figure>
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=1200&q=80" alt="Traditional and modern fusion outfits" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Fusion+Styles';" /><figcaption>Fusion Collections</figcaption></figure>
+          <figure class="gallery-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=1200&q=80" alt="Grand festive clothing section" onerror="this.onerror=null;this.src='https://placehold.co/900x600/f6efe2/5a0f1c?text=Festive+Section';" /><figcaption>Festive Highlights</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <p class="section-kicker">Trusted Since Day One</p>
+          <h2>About Raja Jawli And Readymades</h2>
+          <p>
+            Raja Jawli And Readymades is a trusted clothing store in Madurantakam offering stylish readymade garments,
+            traditional Tamil wear, sarees, veshti, festive clothing, and fashion collections for the whole family.
+          </p>
+          <p>
+            From budget-friendly daily outfits to premium wedding collections, our showroom combines comfort, tradition,
+            and trend-forward fashion with welcoming service.
+          </p>
+        </div>
+        <div class="about-points reveal">
+          <article><i class="fa-solid fa-gem"></i><h3>Quality Fabrics</h3></article>
+          <article><i class="fa-solid fa-shirt"></i><h3>Latest Fashion</h3></article>
+          <article><i class="fa-solid fa-landmark"></i><h3>Traditional Collections</h3></article>
+          <article><i class="fa-solid fa-tags"></i><h3>Affordable Pricing</h3></article>
+          <article><i class="fa-solid fa-people-group"></i><h3>Family Friendly Shopping</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section location" id="location">
+      <div class="container location-grid">
+        <article class="location-card reveal">
+          <p class="section-kicker">Visit Our Store</p>
+          <h2>Raja Jawli And Readymades</h2>
+          <p><i class="fa-solid fa-location-dot"></i> 44A, Hospital Road, Madurantakam, Tamil Nadu</p>
+          <p><i class="fa-solid fa-phone"></i> +91 94422 77889</p>
+          <p><i class="fa-regular fa-clock"></i> Monday - Saturday: 9:30 AM - 9:00 PM</p>
+          <p><i class="fa-regular fa-clock"></i> Sunday: 10:00 AM - 8:00 PM</p>
+          <div class="quick-actions">
+            <a class="btn btn-secondary" href="tel:+919442277889">Call Now</a>
+            <a class="btn btn-secondary" href="https://wa.me/919442277889" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="btn btn-secondary" href="#top">Visit Store</a>
+          </div>
+        </article>
+
+        <div class="map-wrap reveal">
+          <iframe
+            src="https://www.google.com/maps?q=12.5090328,79.887348&output=embed"
+            title="Raja Jawli And Readymades map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Customer Voices</p>
+          <h2>What Families Say</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 star rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>Best place for sarees and veshti in Madurantakam. Great service and very good festive collections.</p>
+            <h3>Meena Lakshmi</h3>
+          </article>
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 star rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>Good collection for men, women, and kids. We completed our wedding shopping in one visit.</p>
+            <h3>Prabhu Kumar</h3>
+          </article>
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="4 star rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+            <p>Affordable and stylish clothing for all occasions. Friendly staff and quality fabrics.</p>
+            <h3>Nandhini Priya</h3>
+          </article>
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 star rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            <p>Their pattu saree range and kids festival sets are excellent. Price options are available for every budget.</p>
+            <h3>Arun Raj</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-text reveal">
+          <p class="section-kicker">Quick Enquiry</p>
+          <h2>Let Us Help You Choose</h2>
+          <p>Share your requirement and our team will get back with suitable options from our latest collections.</p>
+          <div class="quick-contact-list">
+            <a href="tel:+919442277889"><i class="fa-solid fa-phone"></i> Call Now</a>
+            <a href="https://wa.me/919442277889" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="#location"><i class="fa-solid fa-location-dot"></i> Visit Store</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your Name" required />
+
+          <label for="mobile">Mobile Number</label>
+          <input id="mobile" name="mobile" type="tel" placeholder="Your Mobile Number" required />
+
+          <label for="preferredCategory">Preferred Category</label>
+          <select id="preferredCategory" name="preferredCategory" required>
+            <option value="">Select Category</option>
+            <option value="Sarees">Sarees</option>
+            <option value="Mens Wear">Men's Wear</option>
+            <option value="Womens Wear">Women's Wear</option>
+            <option value="Kids Wear">Kids Wear</option>
+            <option value="Traditional">Tamil Traditional Wear</option>
+            <option value="Festival">Festival Collection</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us what you are looking for" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Raja Jawli And Readymades</h3>
+        <p>44A, Hospital Road, Madurantakam, Tamil Nadu</p>
+        <p><i class="fa-solid fa-phone"></i> +91 94422 77889</p>
+      </div>
+      <div>
+        <h4>Opening Hours</h4>
+        <p>Mon - Sat: 9:30 AM - 9:00 PM</p>
+        <p>Sunday: 10:00 AM - 8:00 PM</p>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">Copyright <span id="year"></span> Raja Jawli And Readymades. All rights reserved.</p>
+  </footer>
+
+  <a href="https://wa.me/919442277889" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

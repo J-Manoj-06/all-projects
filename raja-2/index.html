@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raja Jawli And Readymades | Premium Clothing Store in Maduranthakam</title>
+  <meta name="description" content="Raja Jawli And Readymades in Maduranthakam offers premium sarees, men's shirts, readymade garments, branded family clothing, and affordable fashion for every occasion." />
+  <meta name="keywords" content="Raja Jawli And Readymades, Maduranthakam clothing store, sarees, readymade garments, men's shirts, family clothing, Tamil Nadu" />
+  <meta property="og:title" content="Raja Jawli And Readymades | Tradition Meets Style" />
+  <meta property="og:description" content="Your family clothing destination in Maduranthakam. Premium sarees, branded shirts, readymades, and more." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="https://raja-jawli.example.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loader-overlay">
+    <div class="loader-bg-pattern"></div>
+
+    <div class="loader-box">
+      <div class="spool-wrapper">
+        <svg class="spool-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="60" cy="30" rx="40" ry="12" fill="#8B1A2A" stroke="#D4AF37" stroke-width="2"/>
+          <rect x="20" y="30" width="80" height="60" fill="#7B1C2E" stroke="#D4AF37" stroke-width="2"/>
+          <ellipse cx="60" cy="90" rx="40" ry="12" fill="#8B1A2A" stroke="#D4AF37" stroke-width="2"/>
+
+          <ellipse cx="60" cy="50" rx="32" ry="8" fill="none" stroke="#D4AF37" stroke-width="3" stroke-dasharray="6 3" opacity="0.8"/>
+          <ellipse cx="60" cy="60" rx="32" ry="8" fill="none" stroke="#D4AF37" stroke-width="3" stroke-dasharray="6 3" opacity="0.6"/>
+          <ellipse cx="60" cy="70" rx="32" ry="8" fill="none" stroke="#D4AF37" stroke-width="3" stroke-dasharray="6 3" opacity="0.4"/>
+
+          <ellipse cx="60" cy="60" rx="10" ry="10" fill="#5A0A15"/>
+          <ellipse cx="60" cy="60" rx="6" ry="6" fill="#3D0000"/>
+
+          <line class="thread-line" x1="92" y1="60" x2="160" y2="20" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7"/>
+        </svg>
+
+        <div class="needle-wrapper">
+          <svg class="needle-svg" viewBox="0 0 20 120" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="5" width="4" height="90" rx="2" fill="url(#needleGrad)" stroke="#D4AF37" stroke-width="0.5"/>
+            <ellipse cx="10" cy="18" rx="2.5" ry="4" fill="#3D0000" stroke="#D4AF37" stroke-width="0.8"/>
+            <polygon points="8,95 12,95 10,115" fill="#C0C0C0"/>
+            <path d="M 10 18 Q 30 40 10 60 Q -10 80 10 100" stroke="#D4AF37" stroke-width="1" fill="none" stroke-dasharray="3 2" opacity="0.8"/>
+            <defs>
+              <linearGradient id="needleGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#B8B8B8"/>
+                <stop offset="50%" stop-color="#E8E8E8"/>
+                <stop offset="100%" stop-color="#A0A0A0"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+
+      <div class="stitch-line-wrapper">
+        <svg class="stitch-svg" viewBox="0 0 300 20" xmlns="http://www.w3.org/2000/svg">
+          <line class="stitch-progress" x1="0" y1="10" x2="300" y2="10" stroke="#D4AF37" stroke-width="2" stroke-dasharray="12 8" stroke-dashoffset="300"/>
+        </svg>
+      </div>
+
+      <div class="loader-brand">
+        <span class="loader-brand-raja">Raja Jawli</span>
+        <span class="loader-brand-amp">&amp;</span>
+        <span class="loader-brand-ready">Readymades</span>
+      </div>
+
+      <div class="loader-tagline-wrapper">
+        <p class="loader-tagline" id="loaderTagline">Weaving Quality Since Day One...</p>
+      </div>
+
+      <div class="loader-progress-track">
+        <div class="loader-progress-fill" id="loaderProgressFill"></div>
+        <div class="loader-progress-glow"></div>
+      </div>
+
+      <div class="loader-percent" id="loaderPercent">0%</div>
+
+      <div class="fabric-swatch swatch-1">🧣</div>
+      <div class="fabric-swatch swatch-2">👘</div>
+      <div class="fabric-swatch swatch-3">🪡</div>
+      <div class="fabric-swatch swatch-4">✂️</div>
+    </div>
+  </div>
+
+  <header class="site-header" id="home">
+    <nav class="navbar" id="navbar" aria-label="Main Navigation">
+      <a href="#home" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 45C6 30.64 17.64 19 32 19C46.36 19 58 30.64 58 45" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            <path d="M14 45C14 35.06 22.06 27 32 27C41.94 27 50 35.06 50 45" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            <path d="M24 8L41 25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="21" cy="6" r="4" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">Raja Jawli &amp; Readymades</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-panel" id="navLinks">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-nav" target="_blank" rel="noopener" href="https://maps.google.com/?q=12.5090328,79.887348">Visit Us Today</a>
+      </div>
+    </nav>
+
+    <div class="ticker-wrap" aria-label="New arrivals ticker">
+      <div class="ticker-track">
+        <span>🌟 New Arrivals: Wedding Silk Sarees | Branded Shirts | Cotton Collections | Kids Special Wear 🌟</span>
+        <span>🌟 New Arrivals: Wedding Silk Sarees | Branded Shirts | Cotton Collections | Kids Special Wear 🌟</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-slideshow" aria-hidden="true">
+        <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=1600&q=90')"></div>
+        <div class="slide" data-bg="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1600&q=90"></div>
+        <div class="slide" data-bg="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=1600&q=90"></div>
+        <div class="slide" data-bg="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=1600&q=90"></div>
+        <div class="slide" data-bg="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1600&q=90"></div>
+        <div class="slide" data-bg="https://images.unsplash.com/photo-1537832816519-689ad163238b?w=1600&q=90"></div>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-mandala hero-mandala-left" aria-hidden="true">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="100" cy="100" r="82" />
+            <circle cx="100" cy="100" r="58" />
+            <circle cx="100" cy="100" r="34" />
+            <path d="M100 8v184M8 100h184M34 34l132 132M34 166L166 34" />
+            <circle cx="100" cy="20" r="10" />
+            <circle cx="100" cy="180" r="10" />
+            <circle cx="20" cy="100" r="10" />
+            <circle cx="180" cy="100" r="10" />
+          </g>
+        </svg>
+      </div>
+      <div class="hero-mandala hero-mandala-right" aria-hidden="true">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="100" cy="100" r="82" />
+            <circle cx="100" cy="100" r="58" />
+            <circle cx="100" cy="100" r="34" />
+            <path d="M100 8v184M8 100h184M34 34l132 132M34 166L166 34" />
+            <circle cx="100" cy="20" r="10" />
+            <circle cx="100" cy="180" r="10" />
+            <circle cx="20" cy="100" r="10" />
+            <circle cx="180" cy="100" r="10" />
+          </g>
+        </svg>
+      </div>
+      <div class="hero-blob hero-blob-left" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-right" aria-hidden="true"></div>
+      <div class="hero-dash hero-dash-left" aria-hidden="true"></div>
+      <div class="hero-dash hero-dash-right" aria-hidden="true"></div>
+
+      <div class="hero-sparkles" aria-hidden="true">
+        <span class="sparkle"></span>
+        <span class="sparkle"></span>
+        <span class="sparkle"></span>
+        <span class="sparkle"></span>
+        <span class="sparkle"></span>
+        <span class="sparkle"></span>
+        <span class="sparkle"></span>
+        <span class="sparkle"></span>
+      </div>
+
+      <div class="container hero-content" data-aos="fade-up">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          MADURANTHAKAM'S PREMIUM CLOTH HOUSE
+        </div>
+        <h1 id="heroTitle" class="typewriter" data-text="Tradition Meets Style"></h1>
+        <p class="hero-subtitle">Your Family Clothing Destination in Maduranthakam</p>
+        <p class="hero-tagline">Finest Silk Sarees for Every Celebration</p>
+
+        <div class="hero-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-diamond">◆</span>
+          <span class="divider-line"></span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#collections" class="btn btn-accent">Explore Collections</a>
+          <a href="tel:+919677319095" class="btn btn-outline-light">Call Us Now</a>
+        </div>
+
+        <div class="rating-badge" aria-label="Google rating">
+          <span>⭐ 4.1</span>
+          <span>|</span>
+          <span>253 Happy Customers</span>
+        </div>
+
+        <div class="slide-dots" id="heroSlideDots" aria-label="Hero image navigation">
+          <button class="dot active" type="button" data-index="0" aria-label="Slide 1"></button>
+          <button class="dot" type="button" data-index="1" aria-label="Slide 2"></button>
+          <button class="dot" type="button" data-index="2" aria-label="Slide 3"></button>
+          <button class="dot" type="button" data-index="3" aria-label="Slide 4"></button>
+          <button class="dot" type="button" data-index="4" aria-label="Slide 5"></button>
+          <button class="dot" type="button" data-index="5" aria-label="Slide 6"></button>
+        </div>
+      </div>
+
+      <button class="scroll-indicator" id="heroScrollIndicator" type="button" aria-label="Scroll to next section">
+        <span>Scroll to Explore</span>
+        <span class="scroll-arrow"><span class="scroll-dot"></span></span>
+      </button>
+    </section>
+
+    <section class="about section reveal" id="about" data-aos="fade-up">
+      <div class="container split-grid">
+        <article class="about-copy">
+          <h2>Welcome to Raja Jawli &amp; Readymades</h2>
+          <p>
+            For years, Raja Jawli And Readymades has been Maduranthakam's most trusted destination for quality sarees,
+            readymade garments, branded shirts, and family clothing — all at the most affordable prices.
+            We treat every customer like family.
+          </p>
+          <span class="trust-badge">Trusted Since Day One 🏆</span>
+
+          <div class="stats-grid" id="statsGrid">
+            <div class="stat-card">
+              <h3 class="counter" data-target="10">0</h3>
+              <p>Years of Service</p>
+            </div>
+            <div class="stat-card">
+              <h3 class="counter" data-target="5000">0</h3>
+              <p>Happy Customers</p>
+            </div>
+            <div class="stat-card">
+              <h3 class="counter" data-target="4.1">0</h3>
+              <p>Google Rating</p>
+            </div>
+            <div class="stat-card">
+              <h3 class="counter" data-target="7">0</h3>
+              <p>Open Days a Week</p>
+            </div>
+          </div>
+        </article>
+
+        <aside class="about-card fabric-card" data-aos="zoom-in">
+          <h3>Raja Jawli And Readymades</h3>
+          <ul>
+            <li>📍 44A, Hospital Rd, Maduranthakam, Tamil Nadu 603306</li>
+            <li>📞 <a href="tel:+919677319095">+91 96773 19095</a></li>
+            <li>⏰ Monday to Sunday — 8:30 AM to 9:30 PM</li>
+            <li>🛍️ Sarees, Readymades, Branded Shirts &amp; Family Wear</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="collections section reveal" id="collections" data-aos="fade-up">
+      <div class="container">
+        <h2>Our Collections</h2>
+        <div class="collections-grid">
+          <article class="collection-card"><h3>👘 Silk Sarees</h3><p>Premium silk sarees for every occasion</p></article>
+          <article class="collection-card"><h3>👗 Cotton Sarees</h3><p>Comfortable &amp; elegant everyday wear</p></article>
+          <article class="collection-card"><h3>👔 Men's Shirts</h3><p>Branded &amp; trendy shirts for all occasions</p></article>
+          <article class="collection-card"><h3>👶 Kids Wear</h3><p>Cute &amp; colorful outfits for your little ones</p></article>
+          <article class="collection-card"><h3>🧥 Readymade Suits</h3><p>Ready-to-wear family outfits</p></article>
+          <article class="collection-card"><h3>🎁 Wedding Collections</h3><p>Dress up beautifully for every celebration</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why section reveal" data-aos="fade-up">
+      <div class="container">
+        <h2>Why Choose Us</h2>
+        <div class="why-grid">
+          <article class="feature maroon"><h3>Affordable Prices 💰</h3><p>Best value and honest pricing for every family budget.</p></article>
+          <article class="feature cream"><h3>Branded Collection 🏷️</h3><p>Top-quality branded shirts and trend-forward garments.</p></article>
+          <article class="feature maroon"><h3>Open Every Day 📅</h3><p>Shop with convenience all 7 days from morning to night.</p></article>
+          <article class="feature cream"><h3>Friendly Service 🤝</h3><p>Warm support and personalized guidance for every customer.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-catalog section reveal" id="shop-catalog" data-aos="fade-up">
+      <div class="container">
+        <div class="catalog-header">
+          <h2>👗 Explore Our Full Collections</h2>
+          <p>70+ Styles for Every Occasion — Traditional to Modern</p>
+          <div class="gold-divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="catalog-controls" id="catalogControls">
+          <label class="catalog-search-wrap" for="catalogSearch">
+            <span class="sr-only">Search products</span>
+            <input id="catalogSearch" type="search" placeholder="Search by name (e.g. Silk Saree, Veshti...)" />
+          </label>
+          <div class="catalog-tabs" id="catalogTabs" role="tablist" aria-label="Product categories">
+            <button class="catalog-tab active" type="button" data-filter="all">ALL (70)</button>
+            <button class="catalog-tab" type="button" data-filter="sarees">SAREES</button>
+            <button class="catalog-tab" type="button" data-filter="men">MEN'S WEAR</button>
+            <button class="catalog-tab" type="button" data-filter="women">WOMEN'S WEAR</button>
+            <button class="catalog-tab" type="button" data-filter="kids">KIDS</button>
+            <button class="catalog-tab" type="button" data-filter="traditional">TRADITIONAL</button>
+            <button class="catalog-tab" type="button" data-filter="western">WESTERN</button>
+            <button class="catalog-tab" type="button" data-filter="ethnic">ETHNIC</button>
+            <button class="catalog-tab" type="button" data-filter="baby">BABY WEAR</button>
+          </div>
+          <p class="catalog-count" id="catalogCount">Showing 0 of 0 items</p>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+        <p class="catalog-empty" id="catalogEmpty" hidden>No results found 😔 Try a different search!</p>
+        <div class="catalog-more-wrap">
+          <button class="btn btn-accent catalog-more" id="loadMoreBtn" type="button">Load More</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section reveal" data-aos="fade-up">
+      <div class="container">
+        <h2>What Our Customers Say</h2>
+        <div class="review-slider" id="reviewSlider" aria-live="polite">
+          <article class="review-card active">
+            <div class="review-stars">★★★★★</div>
+            <p>"A good collection of dresses are available here and the price is also reasonable."</p>
+            <div class="reviewer"><span class="avatar">R</span><span>Google Review</span></div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Superb trendy collections and affordable prices and best quality — the most important thing is customer service is top class."</p>
+            <div class="reviewer"><span class="avatar">S</span><span>Google Review</span></div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Family function clothes and branded shirts available at the best prices! 💯👍"</p>
+            <div class="reviewer"><span class="avatar">K</span><span>Google Review</span></div>
+          </article>
+        </div>
+        <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Review navigation">
+          <button class="dot active" data-index="0" aria-label="Review 1"></button>
+          <button class="dot" data-index="1" aria-label="Review 2"></button>
+          <button class="dot" data-index="2" aria-label="Review 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="offers section reveal" id="offers" data-aos="zoom-in">
+      <div class="container offer-banner">
+        <h2>🎉 Special Discounts on Branded Shirts!</h2>
+        <p>Visit our store and ask for our latest offers. Hurry — limited stock!</p>
+        <a href="#contact" class="btn btn-offer">Get Today's Offer →</a>
+      </div>
+    </section>
+
+    <section class="gallery section reveal" id="gallery" data-aos="fade-up">
+      <div class="container">
+        <h2>Inside Our Store</h2>
+        <div class="gallery-grid">
+          <button class="gallery-card" type="button" data-label="Silk Saree Display" data-image="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=1200&q=85">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=1200&q=85" alt="Silk saree display" loading="lazy" />
+            <span>Silk Saree Display</span>
+          </button>
+          <button class="gallery-card" type="button" data-label="Colorful Fabrics" data-image="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1200&q=85">
+            <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1200&q=85" alt="Colorful Indian fabrics" loading="lazy" />
+            <span>Colorful Fabrics</span>
+          </button>
+          <button class="gallery-card" type="button" data-label="Traditional Textiles" data-image="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=1200&q=85">
+            <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=1200&q=85" alt="Traditional Indian textiles" loading="lazy" />
+            <span>Traditional Textiles</span>
+          </button>
+          <button class="gallery-card" type="button" data-label="Men's Ethnic Wear" data-image="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=1200&q=85">
+            <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=1200&q=85" alt="Men's ethnic wear" loading="lazy" />
+            <span>Men's Ethnic Wear</span>
+          </button>
+          <button class="gallery-card" type="button" data-label="Women's Collection" data-image="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1200&q=85">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1200&q=85" alt="Women's ethnic collection" loading="lazy" />
+            <span>Women's Collection</span>
+          </button>
+          <button class="gallery-card" type="button" data-label="Fabric Shop Texture" data-image="https://images.unsplash.com/photo-1537832816519-689ad163238b?w=1200&q=85">
+            <img src="https://images.unsplash.com/photo-1537832816519-689ad163238b?w=1200&q=85" alt="Fabric and cloth shop texture" loading="lazy" />
+            <span>Fabric Shop Texture</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section reveal" id="contact" data-aos="fade-up">
+      <div class="container contact-grid">
+        <article class="contact-card">
+          <h2>Visit Raja Jawli And Readymades</h2>
+          <p>📍 44A, Hospital Rd, Maduranthakam, Tamil Nadu 603306</p>
+          <p>📞 <a href="tel:+919677319095">+91 96773 19095</a></p>
+          <p>⏰ Open Daily: 8:30 AM – 9:30 PM</p>
+          <p>⭐ Rated 4.1 / 5 on Google</p>
+        </article>
+        <div class="map-wrap">
+          <iframe
+            title="Raja Jawli And Readymades location map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d500!2d79.887348!3d12.5090328!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a531b6fb9a0427f:0xa876b2f22d0ec7e7!2sRaja%20Jawli%20And%20Readymades!5e0!3m2!1sen!2sin!4v1713000000000!5m2!1sen!2sin"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Raja Jawli &amp; Readymades</h3>
+        <p>Your Family's Favourite Cloth Shop</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>44A, Hospital Rd, Maduranthakam</p>
+        <p><a href="tel:+919677319095">+91 96773 19095</a></p>
+        <p>Open Every Day — 8:30 AM to 9:30 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 Raja Jawli And Readymades. Maduranthakam, Tamil Nadu.
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919677319095" class="floating-btn whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path fill="currentColor" d="M19.11 17.25c-.27-.14-1.57-.78-1.81-.87-.24-.09-.42-.14-.6.14-.17.27-.69.87-.84 1.05-.15.18-.31.2-.58.07-.27-.14-1.13-.42-2.16-1.34-.8-.72-1.34-1.6-1.5-1.87-.16-.27-.02-.42.12-.56.12-.12.27-.31.4-.47.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.47-.07-.14-.6-1.45-.82-1.99-.21-.5-.43-.43-.6-.44-.16-.01-.34-.01-.52-.01-.18 0-.47.07-.72.34-.24.27-.93.9-.93 2.2s.95 2.56 1.08 2.74c.13.18 1.86 2.84 4.5 3.98.63.27 1.13.43 1.51.56.64.2 1.22.17 1.68.1.51-.08 1.57-.64 1.79-1.26.22-.62.22-1.15.15-1.26-.07-.11-.25-.18-.52-.31zM16.03 3.2c-7.05 0-12.77 5.72-12.77 12.77 0 2.25.59 4.37 1.61 6.21L3.2 28.8l6.79-1.62c1.78.97 3.82 1.52 5.99 1.52h.01c7.05 0 12.77-5.72 12.77-12.77S23.08 3.2 16.03 3.2zm0 23.22h-.01c-1.9 0-3.77-.51-5.4-1.48l-.39-.23-4.03.96.98-3.93-.25-.4a10.45 10.45 0 0 1-1.62-5.59c0-5.78 4.7-10.48 10.49-10.48 2.8 0 5.44 1.09 7.41 3.07a10.4 10.4 0 0 1 3.06 7.41c0 5.78-4.7 10.48-10.48 10.48z"/>
+    </svg>
+  </a>
+
+  <button class="floating-btn back-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">×</button>
+    <div class="lightbox-card" id="lightboxCard"></div>
+    <p id="lightboxLabel"></p>
+  </div>
+
+  <div class="enquiry-modal" id="enquiryModal" aria-hidden="true">
+    <div class="enquiry-dialog" role="dialog" aria-modal="true" aria-labelledby="enquiryTitle">
+      <button class="enquiry-close" id="enquiryClose" aria-label="Close enquiry">×</button>
+      <h3 id="enquiryTitle">Enquire About</h3>
+      <p>Contact us to check availability, customise size, or place an order!</p>
+      <div class="enquiry-actions">
+        <a class="enquiry-action call" id="enquiryCall" href="tel:+919677319095">📞 Call: +91 96773 19095</a>
+        <a class="enquiry-action whatsapp-action" id="enquiryWhatsapp" href="https://wa.me/919677319095" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

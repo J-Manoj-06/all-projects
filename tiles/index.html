@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<meta name="description" content="Aravind Hari Ceramics - Premium tiles showroom in Tamil Nadu. Explore luxury floor, wall, cooling, elevation, parking, and designer tiles." />
+	<title>Aravind Hari Ceramics | Premium Tiles Showroom</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Mono:wght@400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<div id="scrollProgress" aria-hidden="true"></div>
+
+	<div id="pageLoader" aria-live="polite">
+		<div class="loader-inner">
+			<div class="loader-unlock-stage" aria-hidden="true">
+				<div class="loader-key" id="loaderKey">
+					<span class="key-head"></span>
+					<span class="key-shaft"></span>
+					<span class="key-teeth"></span>
+				</div>
+				<div class="loader-lock" id="loaderLock">
+					<span class="lock-top"></span>
+					<span class="lock-body"></span>
+				</div>
+			</div>
+			<div class="loader-brand" id="loaderBrand">
+				<div class="loader-logo-frame">
+					<img src="anuj-logo.svg" alt="Anuj Tiles logo" class="anuj-logo-img" />
+				</div>
+				<h1>Aravind Hari Ceramics</h1>
+				<p>AN ANUJ TILES COMPANY</p>
+			</div>
+			<div class="loader-progress-wrap">
+				<span class="loader-progress-line"></span>
+			</div>
+			<p class="loader-caption">Crafting your space...</p>
+		</div>
+	</div>
+
+	<header>
+		<nav id="navbar" class="navbar">
+			<a href="#home" class="nav-brand" aria-label="Aravind Hari Ceramics Home">
+				<img src="anuj-logo.svg" alt="Anuj logo" class="brand-logo" />
+				<span>
+					<strong>Aravind Hari Ceramics</strong>
+					<small>An Anuj Tiles Company</small>
+				</span>
+			</a>
+
+			<button id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu">
+				<span></span><span></span><span></span>
+			</button>
+
+			<div class="nav-links-wrap">
+				<ul class="nav-links">
+					<li><a href="#home">Home</a></li>
+					<li><a href="#collections">Collections</a></li>
+					<li><a href="#tile-types">Tile Types</a></li>
+					<li><a href="#about">About</a></li>
+					<li><a href="#gallery">Gallery</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+				<a href="#contact" class="btn nav-visit-btn">Visit Showroom &#8594;</a>
+			</div>
+		</nav>
+
+		<div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+			<ul>
+				<li><a href="#home">Home</a></li>
+				<li><a href="#collections">Collections</a></li>
+				<li><a href="#tile-types">Tile Types</a></li>
+				<li><a href="#about">About</a></li>
+				<li><a href="#gallery">Gallery</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+		</div>
+	</header>
+
+	<main>
+		<section id="home" class="hero">
+			<div class="hero-slides" id="heroSlides" aria-hidden="true">
+				<figure class="hero-slide is-active" data-img="bg%20(1).jpeg"></figure>
+				<figure class="hero-slide" data-img="bg%20(2).jpeg"></figure>
+				<figure class="hero-slide" data-img="bg%20(3).jpeg"></figure>
+			</div>
+
+			<div class="hero-overlay"></div>
+			<div class="hero-watermark" aria-hidden="true"></div>
+
+			<div class="container hero-content">
+				<article class="hero-copy" data-anim="fade-up">
+					<p class="hero-pill">&#9670; Premium Ceramic Collections - Tamil Nadu's Finest</p>
+					<h1>
+						<span>Tiles That</span>
+						<span class="hero-typed-wrap"><span id="heroTypewriter" class="hero-gradient-text"></span><span class="type-cursor">|</span></span>
+						<span>Crafted for India's Finest Homes.</span>
+					</h1>
+					<p class="hero-subtext">Explore 500+ tile designs - from cooling tiles to designer collections - at Aravind Hari Ceramics, Karunguzhi.</p>
+					<div class="hero-cta-row">
+						<a href="#collections" class="btn btn-primary">Explore Collections</a>
+						<a href="#contact" class="btn btn-ghost">Get Free Consultation &#8594;</a>
+					</div>
+					<p class="hero-trust">&#10003; 500+ Designs &nbsp;&middot;&nbsp; &#10003; Pan-India Delivery &nbsp;&middot;&nbsp; &#10003; Anuj Tiles Quality</p>
+				</article>
+
+				<aside class="hero-tile-stack" data-anim="fade-left" data-delay="150" aria-hidden="true">
+					<div class="stack-card stack-1"><img src="marbles.jpeg" alt="Marbles tile sample" /><span>Marbles</span></div>
+					<div class="stack-card stack-2"><img src="Terracota.jpeg" alt="Terracota tile sample" /><span>Terracota</span></div>
+					<div class="stack-card stack-3"><img src="tiles.jpeg" alt="Tiles sample" /><span>Tiles</span></div>
+				</aside>
+			</div>
+
+			<div class="hero-counter" id="heroCounter">01 / 03</div>
+			<div class="hero-dots" id="heroDots" role="tablist" aria-label="Hero slides"></div>
+		</section>
+
+		<section class="marquee-section" aria-label="Tile categories marquee">
+			<div class="marquee-track" id="marqueeTrack">
+				<span>Floor Tiles &#10022; Wall Tiles &#10022; Cooling Tiles &#10022; Elevation Tiles &#10022; Parking Tiles &#10022; Outdoor Tiles &#10022; Designer Tiles &#10022; Vitrified Tiles &#10022; Ceramic Tiles &#10022; Mosaic Tiles &#10022; Anti-Skid Tiles &#10022; Pool Tiles &#10022;</span>
+				<span aria-hidden="true">Floor Tiles &#10022; Wall Tiles &#10022; Cooling Tiles &#10022; Elevation Tiles &#10022; Parking Tiles &#10022; Outdoor Tiles &#10022; Designer Tiles &#10022; Vitrified Tiles &#10022; Ceramic Tiles &#10022; Mosaic Tiles &#10022; Anti-Skid Tiles &#10022; Pool Tiles &#10022;</span>
+			</div>
+		</section>
+
+		<section class="stats section-pad" id="stats">
+			<div class="container">
+				<div class="section-head center" data-anim="fade-up">
+					<p class="section-label">&#10022; OUR NUMBERS</p>
+					<h2>Trusted Across Tamil Nadu</h2>
+				</div>
+				<div class="stats-grid">
+					<article class="stat-card" data-anim="scale-in" data-delay="0">
+						<p class="stat-value"><span data-counter="500">0</span>+</p>
+						<p class="stat-label">Tile Designs</p>
+					</article>
+					<article class="stat-card" data-anim="scale-in" data-delay="100">
+						<p class="stat-value"><span data-counter="20">0</span>+</p>
+						<p class="stat-label">Years of Trust</p>
+					</article>
+					<article class="stat-card" data-anim="scale-in" data-delay="200">
+						<p class="stat-value"><span data-counter="10000">0</span>+</p>
+						<p class="stat-label">Happy Customers</p>
+					</article>
+					<article class="stat-card" data-anim="scale-in" data-delay="300">
+						<p class="stat-value"><span data-counter="50">0</span>+</p>
+						<p class="stat-label">Brands Available</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="type-gallery section-pad" id="tile-types">
+			<div class="container">
+				<div class="section-head" data-anim="fade-up">
+					<p class="section-label">&#10022; TILE TYPES</p>
+					<h2>Real Tile Types, Real Textures</h2>
+					<p>Explore actual looks for every major category in-store at Aravind Hari Ceramics.</p>
+				</div>
+				<div class="type-gallery-grid">
+					<article class="type-image-card" data-anim="fade-up" data-delay="0">
+						<img src="floor4.jpeg" alt="Floor tiles texture" loading="lazy" />
+						<div><h3>Floor Tiles</h3><p>Vitrified, matte, glossy and anti-skid options.</p></div>
+					</article>
+					<article class="type-image-card" data-anim="fade-up" data-delay="80">
+						<img src="wall4.jpeg" alt="Wall tile patterns" loading="lazy" />
+						<div><h3>Wall Tiles</h3><p>Kitchen, bathroom and accent wall collections.</p></div>
+					</article>
+					<article class="type-image-card" data-anim="fade-up" data-delay="160">
+						<img src="floor5.jpeg" alt="Cooling outdoor tiles" loading="lazy" />
+						<div><h3>Cooling Tiles</h3><p>Climate-smart surfaces suited for Tamil Nadu heat.</p></div>
+					</article>
+					<article class="type-image-card" data-anim="fade-up" data-delay="240">
+						<img src="wall5.jpeg" alt="Elevation tiles for exteriors" loading="lazy" />
+						<div><h3>Elevation Tiles</h3><p>3D and stone-look designs for bold facades.</p></div>
+					</article>
+					<article class="type-image-card" data-anim="fade-up" data-delay="320">
+						<img src="floor6.jpeg" alt="Parking heavy duty tiles" loading="lazy" />
+						<div><h3>Parking Tiles</h3><p>Heavy-duty anti-skid ranges for vehicle areas.</p></div>
+					</article>
+					<article class="type-image-card" data-anim="fade-up" data-delay="400">
+						<img src="wall6.jpeg" alt="Outdoor and garden tile finishes" loading="lazy" />
+						<div><h3>Outdoor &amp; Garden</h3><p>Natural stone looks and anti-slip outdoor finishes.</p></div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="collections section-pad" id="collections">
+			<div class="container">
+				<div class="section-head" data-anim="fade-up">
+					<p class="section-label">&#10022; OUR COLLECTIONS</p>
+					<h2>Every Type of Tile,<br />One Destination.</h2>
+				</div>
+
+				<div class="filter-tabs" id="filterTabs" data-anim="fade-up" data-delay="100">
+					<button class="active" data-filter="all">All</button>
+					<button data-filter="floor">Floor</button>
+					<button data-filter="wall">Wall</button>
+					<button data-filter="cooling">Cooling</button>
+					<button data-filter="elevation">Elevation</button>
+					<button data-filter="parking">Parking</button>
+					<button data-filter="outdoor">Outdoor</button>
+					<button data-filter="designer">Designer</button>
+				</div>
+
+				<div class="category-grid" id="categoryGrid">
+					<article class="tile-card card-xl" data-category="floor" data-anim="tile-flip" data-delay="0">
+						<img src="floor7.jpeg" alt="Floor tiles" loading="eager" />
+						<div class="tile-overlay"></div>
+						<div class="tile-content">
+							<span class="tile-num">01</span>
+							<h3>Floor Tiles</h3>
+							<p>Durable. Elegant. Timeless.</p>
+							<div class="tags"><span>Vitrified</span><span>Ceramic</span><span>Anti-Skid</span><span>Matte</span><span>Glossy</span></div>
+							<a href="#contact">Explore &#8594;</a>
+						</div>
+					</article>
+
+					<article class="tile-card card-tall" data-category="wall" data-anim="tile-flip" data-delay="100">
+						<img src="wall7.jpeg" alt="Wall tiles" loading="eager" />
+						<div class="tile-overlay"></div>
+						<div class="tile-content">
+							<span class="tile-num">02</span>
+							<h3>Wall Tiles</h3>
+							<p>Transform Every Wall Into Art.</p>
+							<div class="tags"><span>Kitchen</span><span>Bathroom</span><span>Accent Wall</span><span>Glossy</span></div>
+							<a href="#contact">Explore &#8594;</a>
+						</div>
+					</article>
+
+					<article class="tile-card" data-category="cooling outdoor" data-anim="tile-flip" data-delay="200">
+						<img src="floor8.jpeg" alt="Cooling tiles" loading="eager" />
+						<div class="tile-overlay"></div>
+						<div class="tile-content">
+							<span class="tile-num">03</span>
+							<h3>Cooling Tiles</h3>
+							<p>Stay Cool. Naturally.</p>
+							<p class="tile-desc">Special tiles with natural cooling properties - ideal for Tamil Nadu's climate. Keeps floors 3-5 C cooler than regular tiles.</p>
+							<span class="special-badge badge-green">CLIMATE SMART &#10022;</span>
+							<div class="tags"><span>Kotah Stone</span><span>Porcelain</span><span>Heat-Resistant</span><span>Outdoor Safe</span></div>
+							<a href="#contact">Explore &#8594;</a>
+						</div>
+					</article>
+
+					<article class="tile-card" data-category="elevation" data-anim="tile-flip" data-delay="300">
+						<img src="wall8.jpeg" alt="Elevation tiles" loading="lazy" />
+						<div class="tile-overlay"></div>
+						<div class="tile-content">
+							<span class="tile-num">04</span>
+							<h3>Elevation Tiles</h3>
+							<p>Make Your Exterior Unforgettable.</p>
+							<div class="tags"><span>Outdoor</span><span>Weather-Proof</span><span>3D Texture</span><span>Stone Look</span></div>
+							<a href="#contact">Explore &#8594;</a>
+						</div>
+					</article>
+
+					<article class="tile-card" data-category="parking" data-anim="tile-flip" data-delay="400">
+						<img src="floor9.jpeg" alt="Parking tiles" loading="lazy" />
+						<div class="tile-overlay"></div>
+						<div class="tile-content">
+							<span class="tile-num">05</span>
+							<h3>Parking Tiles</h3>
+							<p>Built to Bear Weight. Built to Last.</p>
+							<div class="tags"><span>Heavy Duty</span><span>Anti-Skid</span><span>Vitrified</span><span>Acid-Resistant</span></div>
+							<a href="#contact">Explore &#8594;</a>
+						</div>
+					</article>
+
+					<article class="tile-card" data-category="outdoor" data-anim="tile-flip" data-delay="500">
+						<img src="wall9.jpeg" alt="Outdoor garden tiles" loading="lazy" />
+						<div class="tile-overlay"></div>
+						<div class="tile-content">
+							<span class="tile-num">06</span>
+							<h3>Outdoor / Garden Tiles</h3>
+							<p>Nature Meets Craftsmanship.</p>
+							<div class="tags"><span>Anti-Slip</span><span>Frost-Resistant</span><span>Natural Stone</span><span>Porcelain</span></div>
+							<a href="#contact">Explore &#8594;</a>
+						</div>
+					</article>
+
+					<article class="tile-card card-wide" data-category="designer" data-anim="tile-flip" data-delay="600">
+						<img src="floor10.jpeg" alt="Designer tiles" loading="lazy" />
+						<div class="tile-overlay"></div>
+						<div class="tile-content">
+							<span class="tile-num">07</span>
+							<h3>Designer Tiles</h3>
+							<p>Patterns That Tell Your Story.</p>
+							<span class="special-badge">PREMIUM COLLECTION</span>
+							<div class="tags"><span>Geometric</span><span>Moroccan</span><span>Italian</span><span>Custom Print</span><span>3D</span></div>
+							<a href="#contact">Explore &#8594;</a>
+						</div>
+					</article>
+
+					<article class="tile-card" data-category="wall" data-anim="tile-flip" data-delay="700">
+						<img src="wall10.jpeg" alt="Bathroom tiles" loading="lazy" />
+						<div class="tile-overlay"></div>
+						<div class="tile-content">
+							<span class="tile-num">08</span>
+							<h3>Bathroom Tiles</h3>
+							<p>Luxury in Every Shower.</p>
+							<div class="tags"><span>Waterproof</span><span>Slip-Resistant</span><span>Large Format</span><span>Mosaic</span></div>
+							<a href="#contact">Explore &#8594;</a>
+						</div>
+					</article>
+
+					<article class="tile-card" data-category="wall" data-anim="tile-flip" data-delay="800">
+						<img src="wall11.jpeg" alt="Kitchen tiles" loading="lazy" />
+						<div class="tile-overlay"></div>
+						<div class="tile-content">
+							<span class="tile-num">09</span>
+							<h3>Kitchen Tiles</h3>
+							<p>From Backsplash to Boldness.</p>
+							<div class="tags"><span>Easy Clean</span><span>Heat Resistant</span><span>Glossy</span><span>Subway</span></div>
+							<a href="#contact">Explore &#8594;</a>
+						</div>
+					</article>
+
+					<article class="tile-card card-wide" data-category="floor" data-anim="tile-flip" data-delay="900">
+						<img src="floor11.jpeg" alt="Vitrified tiles" loading="lazy" />
+						<div class="tile-overlay"></div>
+						<div class="tile-content">
+							<span class="tile-num">10</span>
+							<h3>Vitrified Tiles (Full Body)</h3>
+							<p>The Gold Standard in Tiling.</p>
+							<span class="special-badge">BESTSELLER &#10022;</span>
+							<div class="tags"><span>Double Charge</span><span>Full Body</span><span>Nano Polish</span><span>Scratch-Proof</span></div>
+							<a href="#contact">Explore &#8594;</a>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="products section-pad" id="products">
+			<div class="container">
+				<div class="section-head" data-anim="fade-up">
+					<p class="section-label">&#10022; FEATURED</p>
+					<h2>Our Most Loved Designs</h2>
+				</div>
+
+				<div class="product-strip-wrap" data-anim="fade-up" data-delay="100">
+					<button class="strip-arrow left" id="prodLeft" aria-label="Scroll left">&#10094;</button>
+					<div class="product-strip" id="productStrip">
+							<article class="product-card"><img src="floor12.jpeg" alt="Carrara White" /><div><p>COLUMN A</p><h3>Carrara White Marble Effect</h3><small>800x800mm | Floor/Wall</small><div class="swatches"><button class="swatch active" data-style="matte"></button><button class="swatch" data-style="glossy"></button><button class="swatch" data-style="satin"></button></div></div></article>
+							<article class="product-card"><img src="wall12.jpeg" alt="Rustic Terracotta" /><div><p>COLUMN B</p><h3>Rustic Terracotta Matte</h3><small>600x600mm | Floor/Outdoor</small><div class="swatches"><button class="swatch active" data-style="matte"></button><button class="swatch" data-style="glossy"></button><button class="swatch" data-style="satin"></button></div></div></article>
+							<article class="product-card"><img src="floor1.jpeg" alt="Midnight Black" /><div><p>COLUMN C</p><h3>Midnight Black Vitrified</h3><small>1200x600mm | Floor</small><div class="swatches"><button class="swatch active" data-style="matte"></button><button class="swatch" data-style="glossy"></button><button class="swatch" data-style="satin"></button></div></div></article>
+							<article class="product-card"><img src="wall1.jpeg" alt="Sage Green Wall" /><div><p>COLUMN D</p><h3>Sage Green Wall Tile</h3><small>300x600mm | Wall/Kitchen</small><div class="swatches"><button class="swatch active" data-style="matte"></button><button class="swatch" data-style="glossy"></button><button class="swatch" data-style="satin"></button></div></div></article>
+							<article class="product-card"><img src="floor2.jpeg" alt="Geometric Moroccan" /><div><p>COLUMN E</p><h3>Geometric Moroccan Pattern</h3><small>300x300mm | Designer</small><div class="swatches"><button class="swatch active" data-style="matte"></button><button class="swatch" data-style="glossy"></button><button class="swatch" data-style="satin"></button></div></div></article>
+							<article class="product-card"><img src="wall2.jpeg" alt="Natural Stone" /><div><p>COLUMN F</p><h3>Natural Stone Look</h3><small>600x600mm | Cooling/Outdoor</small><div class="swatches"><button class="swatch active" data-style="matte"></button><button class="swatch" data-style="glossy"></button><button class="swatch" data-style="satin"></button></div></div></article>
+							<article class="product-card"><img src="floor3.jpeg" alt="Creme Marble" /><div><p>COLUMN G</p><h3>Creme Marble Grande</h3><small>800x1600mm | Floor/Wall</small><div class="swatches"><button class="swatch active" data-style="matte"></button><button class="swatch" data-style="glossy"></button><button class="swatch" data-style="satin"></button></div><a href="#contact" class="btn btn-quote">Get Quote</a></div></article>
+							<article class="product-card"><img src="wall3.jpeg" alt="Brick Terracotta" /><div><p>COLUMN H</p><h3>Brick Terracotta Elevation</h3><small>200x400mm | Elevation</small><div class="swatches"><button class="swatch active" data-style="matte"></button><button class="swatch" data-style="glossy"></button><button class="swatch" data-style="satin"></button></div><a href="#contact" class="btn btn-quote">Get Quote</a></div></article>
+					</div>
+					<button class="strip-arrow right" id="prodRight" aria-label="Scroll right">&#10095;</button>
+				</div>
+			</div>
+		</section>
+
+		<section class="why-us section-pad" id="about">
+			<div class="container why-grid">
+				<div class="showroom-panel" data-anim="fade-right">
+					<h3>Aravind Hari Ceramics</h3>
+					<div class="showroom-window">
+						<img src="location.png" alt="Aravind Hari Ceramics showroom location" class="showroom-location-img" loading="lazy" />
+					</div>
+					<p>An Anuj Tiles Company</p>
+				</div>
+				<div class="why-list">
+					<div class="section-head" data-anim="fade-up">
+						<p class="section-label">&#10022; WHY CHOOSE US</p>
+						<h2>Why 10,000+ Customers Choose Us</h2>
+					</div>
+					<article class="why-item" data-anim="fade-left" data-delay="0"><h4>&#9670; Anuj Tiles Quality Assurance</h4><p>Backed by decades of industry trust and certified quality.</p></article>
+					<article class="why-item" data-anim="fade-left" data-delay="150"><h4>&#9670; 500+ Tile Designs in Stock</h4><p>From budget to luxury - all available for immediate purchase.</p></article>
+					<article class="why-item" data-anim="fade-left" data-delay="300"><h4>&#9670; Cooling Tiles Specialists</h4><p>Tamil Nadu's leading experts in climate-smart tile solutions.</p></article>
+					<article class="why-item" data-anim="fade-left" data-delay="450"><h4>&#9670; Custom Tile Consultation</h4><p>Free in-showroom design consultation for every project.</p></article>
+					<article class="why-item" data-anim="fade-left" data-delay="600"><h4>&#9670; Pan-India Delivery</h4><p>Bulk order delivery anywhere across India, on time.</p></article>
+					<article class="why-item" data-anim="fade-left" data-delay="750"><h4>&#9670; EMI &amp; Bulk Pricing</h4><p>Flexible payment options for contractors and home builders.</p></article>
+				</div>
+			</div>
+		</section>
+
+		<section class="size-guide section-pad" id="sizes">
+			<div class="container">
+				<div class="section-head" data-anim="fade-up">
+					<p class="section-label">&#10022; TILE SIZE GUIDE</p>
+					<h2>Find Your Perfect Tile Size</h2>
+				</div>
+				<div class="size-grid" id="sizeGrid">
+					<button class="size-item" data-size="200x200mm" data-info="Best for compact kitchen backsplashes and utility spaces."><span class="sq sq-200"></span><strong>200x200mm</strong><small>Best for: Kitchen</small></button>
+					<button class="size-item" data-size="300x300mm" data-info="Ideal for bathrooms, balconies, and compact residential zones."><span class="sq sq-300"></span><strong>300x300mm</strong><small>Best for: Bathroom</small></button>
+					<button class="size-item" data-size="300x600mm" data-info="Great for modern walls, kitchen backsplashes, and shower zones."><span class="sq sq-3060"></span><strong>300x600mm</strong><small>Best for: Wall</small></button>
+					<button class="size-item" data-size="600x600mm" data-info="Most popular size. Ideal for living rooms, bedrooms, and commercial spaces. Available in 50+ designs."><span class="sq sq-600"></span><strong>600x600mm</strong><small>Best for: Floor</small></button>
+					<button class="size-item" data-size="800x800mm" data-info="Premium large-format finish for luxury homes and lobbies."><span class="sq sq-800"></span><strong>800x800mm</strong><small>Best for: Luxury Floor</small></button>
+					<button class="size-item" data-size="1200x600mm" data-info="Elegant large slab appearance for grand halls and statement walls."><span class="sq sq-1260"></span><strong>1200x600mm</strong><small>Best for: Statement Spaces</small></button>
+				</div>
+				<div class="size-tooltip" id="sizeTooltip"><p id="sizeTooltipText"></p></div>
+			</div>
+		</section>
+
+		<section class="testimonials section-pad" id="testimonials">
+			<div class="container">
+				<div class="section-head center" data-anim="fade-up">
+					<p class="section-label">&#10022; TESTIMONIALS</p>
+					<h2>What Our Customers Say</h2>
+					<p>Trusted by homeowners, architects, and contractors.</p>
+				</div>
+				<div class="testimonial-slider" id="testimonialSlider" data-anim="fade-up" data-delay="100">
+					<article class="testimonial is-active"><span class="quote-mark">&quot;</span><p>We renovated our entire home with cooling tiles from Aravind Hari Ceramics. The quality is outstanding and the difference in floor temperature is remarkable. Highly recommend!</p><h4>Rajesh Kumar, Homeowner, Chennai</h4><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></article>
+					<article class="testimonial"><span class="quote-mark">&quot;</span><p>As a contractor, I've sourced tiles from many places. Anuj Tiles quality through Aravind Hari Ceramics is consistently the best. Great pricing on bulk orders too.</p><h4>Senthil Murugan, Contractor, Villupuram</h4><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></article>
+					<article class="testimonial"><span class="quote-mark">&quot;</span><p>The designer tile collection is simply beautiful. Our kitchen backsplash gets compliments from every visitor. The staff guided us so well during selection.</p><h4>Priya Anand, Interior Designer, Pondicherry</h4><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></article>
+				</div>
+				<div class="testimonial-dots" id="testimonialDots"></div>
+			</div>
+		</section>
+
+		<section class="visualizer section-pad" id="visualizer">
+			<div class="container">
+				<div class="section-head" data-anim="fade-up">
+					<p class="section-label">&#10022; ROOM VISUALIZER</p>
+					<h2>Visualize Tiles in Your Space</h2>
+					<p>Click a tile style to preview</p>
+				</div>
+				<div class="room-wrap" data-anim="scale-in" data-delay="100">
+					<div class="room-back-wall" id="roomWall"></div>
+					<div class="room-floor" id="roomFloor"></div>
+				</div>
+				<div class="visualizer-controls" id="visualizerControls">
+					<button class="active" data-style="marble">Marble White</button>
+					<button data-style="slate">Slate Grey</button>
+					<button data-style="terracotta">Terracotta Red</button>
+					<button data-style="sage">Sage Green</button>
+					<button data-style="midnight">Midnight Black</button>
+					<button data-style="beige">Beige Stone</button>
+					<button data-style="rosewood">Rosewood</button>
+					<button data-style="ocean">Ocean Blue</button>
+				</div>
+			</div>
+		</section>
+
+		<section class="gallery section-pad" id="gallery">
+			<div class="container">
+				<div class="section-head center" data-anim="fade-up">
+					<p class="section-label">&#10022; GALLERY</p>
+					<h2>Real Homes. Real Transformations.</h2>
+				</div>
+				<div class="masonry" id="galleryGrid">
+					<figure class="gallery-item" data-anim="fade-up" data-delay="0"><img loading="lazy" src="floor4.jpeg" alt="Tile interior project" /><figcaption>View Project</figcaption></figure>
+					<figure class="gallery-item" data-anim="fade-up" data-delay="80"><img loading="lazy" src="wall4.jpeg" alt="Kitchen tile project" /><figcaption>View Project</figcaption></figure>
+					<figure class="gallery-item" data-anim="fade-up" data-delay="160"><img loading="lazy" src="floor5.jpeg" alt="Bathroom tile project" /><figcaption>View Project</figcaption></figure>
+					<figure class="gallery-item" data-anim="fade-up" data-delay="240"><img loading="lazy" src="wall5.jpeg" alt="Designer tile project" /><figcaption>View Project</figcaption></figure>
+					<figure class="gallery-item" data-anim="fade-up" data-delay="320"><img loading="lazy" src="floor6.jpeg" alt="Floor tile project" /><figcaption>View Project</figcaption></figure>
+					<figure class="gallery-item" data-anim="fade-up" data-delay="400"><img loading="lazy" src="wall6.jpeg" alt="Wall tile project" /><figcaption>View Project</figcaption></figure>
+					<figure class="gallery-item" data-anim="fade-up" data-delay="480"><img loading="lazy" src="floor7.jpeg" alt="Vitrified tile project" /><figcaption>View Project</figcaption></figure>
+					<figure class="gallery-item" data-anim="fade-up" data-delay="560"><img loading="lazy" src="wall7.jpeg" alt="Elevation tile project" /><figcaption>View Project</figcaption></figure>
+				</div>
+			</div>
+		</section>
+
+		<section class="contact section-pad" id="contact">
+			<div class="container contact-grid">
+				<article class="contact-card" data-anim="fade-right">
+					<h3>Visit Our Showroom</h3>
+					<p>Come see 500+ tile designs in person</p>
+					<div>
+						<h4>&#9670; Address:</h4>
+						<p>Aravind Hari Ceramics<br />Karunguzhi, Tamil Nadu, India<br />(Sub-company of Anuj Tiles)</p>
+					</div>
+					<div>
+						<h4>&#9670; Hours:</h4>
+						<p>Monday - Saturday: 9:00 AM - 7:00 PM<br />Sunday: 10:00 AM - 5:00 PM</p>
+					</div>
+					<div>
+						<h4>&#9670; Services:</h4>
+						<p>Free design consultation - Bulk pricing - Sample tiles to take home</p>
+					</div>
+					<a class="btn btn-ghost" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/place/Aravind+Hari+Ceramics/@12.4674572,79.8511606">Get Directions &#8594;</a>
+				</article>
+
+				<form id="inquiryForm" class="inquiry-form" data-anim="fade-left" novalidate>
+					<h3>Quick Inquiry</h3>
+					<label class="field">
+						<input type="text" name="name" required placeholder=" " />
+						<span>Name</span>
+					</label>
+					<label class="field">
+						<input type="tel" name="phone" required placeholder=" " />
+						<span>Phone</span>
+					</label>
+					<label class="field">
+						<select name="tileType" required>
+							<option value="" disabled selected></option>
+							<option>Floor Tiles</option>
+							<option>Wall Tiles</option>
+							<option>Cooling Tiles</option>
+							<option>Elevation Tiles</option>
+							<option>Parking Tiles</option>
+							<option>Designer Tiles</option>
+						</select>
+						<span>Tile Type</span>
+					</label>
+					<label class="field">
+						<textarea name="message" rows="4" required placeholder=" "></textarea>
+						<span>Message</span>
+					</label>
+					<button type="submit" class="btn btn-primary full">Send Inquiry</button>
+				</form>
+			</div>
+			<div id="toast" class="toast" role="status" aria-live="polite">Thank you! We'll contact you within 24 hours.</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="container footer-grid">
+			<div>
+				<img src="anuj-logo.svg" alt="Anuj logo" class="footer-logo" />
+				<h3>Aravind Hari Ceramics</h3>
+				<p>An Anuj Tiles Company</p>
+				<p>Where Every Floor Tells a Story</p>
+				<div class="socials"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">YouTube</a><a href="#">WhatsApp</a></div>
+			</div>
+			<div>
+				<h4>Quick Links</h4>
+				<ul><li><a href="#home">Home</a></li><li><a href="#collections">Collections</a></li><li><a href="#tile-types">Tile Types</a></li><li><a href="#about">About</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul>
+			</div>
+			<div>
+				<h4>Tile Categories</h4>
+				<ul><li>Floor Tiles</li><li>Wall Tiles</li><li>Cooling Tiles</li><li>Elevation Tiles</li><li>Parking Tiles</li><li>Outdoor Tiles</li><li>Designer Tiles</li></ul>
+			</div>
+			<div>
+				<h4>Contact</h4>
+				<ul><li>Karunguzhi, Tamil Nadu</li><li>[Phone Number]</li><li>Mon-Sat: 9AM-7PM</li></ul>
+				<a href="#contact" class="btn btn-ghost">Book Consultation</a>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<p>&copy; 2025 Aravind Hari Ceramics. A sub-company of Anuj Tiles. All rights reserved.</p>
+			<p>Made with &#9829; in Tamil Nadu</p>
+		</div>
+	</footer>
+
+	<a class="whatsapp-float" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp chat">
+		<span class="wa-icon" aria-hidden="true">
+			<svg viewBox="0 0 24 24" focusable="false" role="img" aria-label="WhatsApp">
+				<path d="M19.11 4.93A9.95 9.95 0 0 0 12.01 2C6.5 2 2.01 6.49 2.01 12c0 1.76.46 3.48 1.32 5L2 22l5.11-1.3a9.94 9.94 0 0 0 4.89 1.25h.01c5.51 0 9.99-4.49 9.99-10a9.9 9.9 0 0 0-2.89-7.02Zm-7.1 15.33a8.27 8.27 0 0 1-4.2-1.15l-.3-.18-3.03.77.81-2.95-.2-.31a8.25 8.25 0 1 1 6.92 3.82Zm4.52-6.17c-.25-.12-1.47-.73-1.7-.81-.22-.08-.39-.12-.56.12-.16.25-.64.81-.79.98-.15.16-.29.18-.54.06a6.77 6.77 0 0 1-1.98-1.22 7.44 7.44 0 0 1-1.38-1.72c-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.12-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.13-.56-1.38-.78-1.89-.2-.49-.4-.43-.56-.44h-.48c-.16 0-.43.06-.66.31-.23.25-.88.86-.88 2.1 0 1.25.9 2.44 1.03 2.61.12.17 1.76 2.69 4.27 3.78.6.25 1.06.41 1.42.54.61.19 1.16.16 1.58.1.49-.07 1.48-.6 1.69-1.18.2-.58.2-1.08.14-1.19-.06-.1-.22-.16-.47-.28Z" />
+			</svg>
+		</span>
+		<span class="wa-text">Chat with us!</span>
+	</a>
+	<button id="backToTop" class="back-to-top" aria-label="Back to top">&#8593;</button>
+
+	<div id="lightbox" class="lightbox" aria-hidden="true">
+		<button id="lightboxClose" class="lightbox-close" aria-label="Close">&times;</button>
+		<button id="lightboxPrev" class="lightbox-arrow prev" aria-label="Previous">&#10094;</button>
+		<img id="lightboxImage" src="" alt="Expanded gallery view" />
+		<button id="lightboxNext" class="lightbox-arrow next" aria-label="Next">&#10095;</button>
+	</div>
+
+	<script src="script.js" defer></script>
+</body>
+</html>

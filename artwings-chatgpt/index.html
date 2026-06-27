@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ArtWings — Handcrafted Engraved Keepsakes</title>
+  <meta name="description" content="Premium wooden engraving gifts — personalized, handcrafted, and timeless.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark">AW</div>
+      <div class="brand-name">ArtWings</div>
+    </div>
+    <nav class="main-nav">
+      <a href="#collections">Collections</a>
+      <a href="#shop">Shop</a>
+      <a href="#story">Our Story</a>
+      <a href="#finder">Gift Finder</a>
+      <button class="cta small">Create Your Gift</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden></div>
+      <div class="hero-content container">
+        <div class="hero-left">
+          <h1 class="hero-title">Create a Gift That Lasts Forever</h1>
+          <p class="hero-sub">Hand-engraved wooden keepsakes that carry memory, crafted with care and cinematic artistry.</p>
+          <div class="hero-ctas">
+            <button class="cta primary">Start Personalizing</button>
+            <a class="cta ghost" href="#collections">Explore Collections</a>
+          </div>
+          <div class="badges">
+            <span>Free Gift Wrapping</span>
+            <span>3–5 Day Express</span>
+            <span>Sustainably Sourced</span>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="product-mockup" id="mockup">
+            <div class="wood-surface"></div>
+            <div class="engraved-card">
+              <div class="engrave-art"></div>
+              <div class="engrave-text">For Moments That Matter</div>
+            </div>
+            <canvas id="particles" class="particles"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories container" id="collections">
+      <h2 class="section-title">Curated Collections</h2>
+      <p class="section-desc">Gifts for every moment — crafted to be kept forever.</p>
+      <div class="category-grid">
+        <div class="category-card" data-name="Personalized Portraits">
+          <div class="card-surface"></div>
+          <h3>Personalized Portraits</h3>
+        </div>
+        <div class="category-card" data-name="Couple Gifts">
+          <div class="card-surface"></div>
+          <h3>Couple Gifts</h3>
+        </div>
+        <div class="category-card" data-name="Name Plates">
+          <div class="card-surface"></div>
+          <h3>Name Plates</h3>
+        </div>
+        <div class="category-card" data-name="Festival Gifts">
+          <div class="card-surface"></div>
+          <h3>Festival Gifts</h3>
+        </div>
+        <div class="category-card" data-name="Corporate Gifts">
+          <div class="card-surface"></div>
+          <h3>Corporate Gifts</h3>
+        </div>
+        <div class="category-card" data-name="Memorial Pieces">
+          <div class="card-surface"></div>
+          <h3>Memorial Pieces</h3>
+        </div>
+        <div class="category-card special" data-name="Celebrity Engravings">
+          <div class="card-surface"></div>
+          <h3>Celebrity Engravings</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="featured container" id="shop">
+      <div class="section-head">
+        <h2 class="section-title">Featured Pieces</h2>
+        <p class="section-desc">A rotating edit of best sellers, new arrivals, and handpicked commissions.</p>
+      </div>
+      <div class="product-carousel">
+        <!-- product cards -->
+        <article class="product-card" data-id="p1">
+          <div class="product-surface">
+            <div class="badge best">Best Seller</div>
+            <div class="wood-img"></div>
+          </div>
+          <h3 class="product-title">Custom Name Engraving — Walnut Plate</h3>
+          <div class="product-meta">From $49 — Personalized</div>
+        </article>
+
+        <article class="product-card" data-id="p2">
+          <div class="product-surface">
+            <div class="badge new">New</div>
+            <div class="wood-img"></div>
+          </div>
+          <h3 class="product-title">Couple Silhouette Frame</h3>
+          <div class="product-meta">From $79 — Frames</div>
+        </article>
+
+        <article class="product-card" data-id="p3">
+          <div class="product-surface">
+            <div class="badge personal">Personalized</div>
+            <div class="wood-img"></div>
+          </div>
+          <h3 class="product-title">Hand-Finished Desk Plaque</h3>
+          <div class="product-meta">From $35 — Desk</div>
+        </article>
+
+        <article class="product-card" data-id="p4">
+          <div class="product-surface celebrity">
+            <div class="badge limited">Limited</div>
+            <div class="wood-img"></div>
+          </div>
+          <h3 class="product-title">Iconic Portrait Engraving</h3>
+          <div class="product-meta">Collector Edition</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PRODUCT GRID (masonry-like) -->
+    <section class="gallery container">
+      <h2 class="section-title">Gallery</h2>
+      <div class="filters">
+        <div class="filter-chip">Occasion</div>
+        <div class="filter-chip">Wood Type</div>
+        <div class="filter-chip">Price</div>
+        <div class="filter-chip">Engraving Style</div>
+        <div class="filter-chip">Packaging</div>
+      </div>
+      <div class="grid masonry" id="productGrid">
+        <!-- example items -->
+        <div class="grid-item" data-type="portrait">
+          <div class="grid-surface"></div>
+          <h4>Family Portrait — Maple</h4>
+        </div>
+        <div class="grid-item" data-type="couple">
+          <div class="grid-surface"></div>
+          <h4>Couple Silhouette — Teak</h4>
+        </div>
+        <div class="grid-item" data-type="pet">
+          <div class="grid-surface"></div>
+          <h4>Pet Portrait — Rosewood</h4>
+        </div>
+        <div class="grid-item" data-type="home">
+          <div class="grid-surface"></div>
+          <h4>Welcome Name Plate — Bamboo</h4>
+        </div>
+        <div class="grid-item" data-type="memorial">
+          <div class="grid-surface"></div>
+          <h4>Memory Plaque — Walnut</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND STORY -->
+    <section class="story" id="story">
+      <div class="container story-inner">
+        <div class="story-left">
+          <h2 class="section-title">From Design to Delivery</h2>
+          <p class="section-desc">Every piece begins with a story. Our artisans translate moments into handcrafted wooden art — designed, carved, finished, and wrapped with care.</p>
+          <ol class="timeline">
+            <li><strong>Design</strong> — Custom concept & composition</li>
+            <li><strong>Engraving</strong> — Precision laser & hand detailing</li>
+            <li><strong>Finishing</strong> — Oil polish & hand burnish</li>
+            <li><strong>Packaging</strong> — Premium box & message card</li>
+            <li><strong>Delivery</strong> — Tracked, insured, and prompt</li>
+          </ol>
+        </div>
+        <div class="story-right">
+          <div class="story-visual wood-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GIFT FINDER -->
+    <section class="finder container" id="finder">
+      <h2 class="section-title">Find the Perfect Gift</h2>
+      <p class="section-desc">Answer a few questions and we'll guide you to a curated selection.</p>
+      <div class="finder-wizard">
+        <div class="wizard-step" data-step="1">
+          <h3>Occasion</h3>
+          <div class="options">
+            <button class="option">Birthday</button>
+            <button class="option">Anniversary</button>
+            <button class="option">Wedding</button>
+            <button class="option">Corporate</button>
+          </div>
+        </div>
+        <div class="wizard-step" data-step="2">
+          <h3>Recipient</h3>
+          <div class="options">
+            <button class="option">Partner</button>
+            <button class="option">Parent</button>
+            <button class="option">Friend</button>
+            <button class="option">Colleague</button>
+          </div>
+        </div>
+        <div class="wizard-step" data-step="3">
+          <h3>Budget</h3>
+          <input type="range" min="20" max="500" value="80">
+        </div>
+        <div class="wizard-cta">
+          <button class="cta primary" id="wizardGo">Show Recommendations</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CELEBRITY COLLECTION -->
+    <section class="celebrity container">
+      <h2 class="section-title">Iconic Portrait Engravings</h2>
+      <div class="celebrity-grid">
+        <div class="celebrity-card">
+          <div class="celebrity-surface"></div>
+          <h4>Tribute Series — Timeless Icons</h4>
+        </div>
+        <div class="celebrity-card">
+          <div class="celebrity-surface"></div>
+          <h4>Collector's Edition</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS & SOCIAL PROOF -->
+    <section class="social container">
+      <h2 class="section-title">Gifts Made for Real Moments</h2>
+      <div class="stats">
+        <div><strong>12k+</strong><span>Orders</span></div>
+        <div><strong>8.9/10</strong><span>Repeat Satisfaction</span></div>
+        <div><strong>4.9★</strong><span>Average Rating</span></div>
+      </div>
+      <div class="testimonials">
+        <blockquote>"The engraving brought tears — it's now our family's heirloom." — Asha</blockquote>
+        <blockquote>"A stunning, thoughtful gift that arrived beautifully boxed." — Marcus</blockquote>
+      </div>
+      <div class="insta-gallery">
+        <div class="insta-item"></div>
+        <div class="insta-item"></div>
+        <div class="insta-item"></div>
+      </div>
+    </section>
+
+    <!-- MOCK CHECKOUT -->
+    <section class="checkout container">
+      <h2 class="section-title">Checkout (Demo)</h2>
+      <div class="checkout-panel">
+        <div class="order-summary">
+          <h3>Your Order</h3>
+          <div class="order-item">Custom Name Plate — Walnut — $49</div>
+          <div class="order-item">Premium Box — $8</div>
+          <div class="order-total">Total: $57</div>
+          <button class="cta primary">Proceed to Payment</button>
+        </div>
+        <div class="checkout-visual wood-panel small"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ArtWings</strong>
+        <p>Crafting memory in wood.</p>
+      </div>
+      <div>
+        <small>© 2026 ArtWings — All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <div id="productModal" class="modal" aria-hidden>
+    <div class="modal-shell">
+      <button class="modal-close">✕</button>
+      <div class="modal-body">
+        <div class="gallery-3d">
+          <div class="gallery-main"></div>
+          <div class="gallery-thumbs"></div>
+        </div>
+        <div class="product-info">
+          <h2 class="product-name">Product Name</h2>
+          <p class="product-price">$99</p>
+          <div class="customize">
+            <label>Name / Message</label>
+            <input id="customText" placeholder="Enter name or message">
+            <label>Wood</label>
+            <select id="woodSelect"><option>Walnut</option><option>Teak</option><option>Maple</option><option>Rosewood</option></select>
+            <label>Font</label>
+            <select id="fontSelect"><option>Serif Elegant</option><option>Handwritten</option><option>Minimal</option></select>
+            <div class="live-preview">
+              <div class="preview-surface"></div>
+              <div class="preview-text" id="previewText">Your Name Here</div>
+            </div>
+            <button class="cta primary add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>

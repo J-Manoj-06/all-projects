@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="170" viewBox="0 0 280 170" role="img" aria-label="Anuj Tiles logo">
+  <defs>
+    <pattern id="check" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#ffffff"/>
+      <rect width="8" height="8" fill="#000000"/>
+      <rect x="8" y="8" width="8" height="8" fill="#000000"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="278" height="168" fill="url(#check)" stroke="#333333" stroke-width="2"/>
+  <rect x="18" y="18" width="244" height="134" fill="#ef2216" stroke="#ffde00" stroke-width="4"/>
+  <text x="32" y="102" font-family="Impact, Arial Black, sans-serif" font-size="74" font-weight="900" fill="#ffffff">Anuj</text>
+  <rect x="32" y="112" width="92" height="26" fill="#ef2216"/>
+  <text x="37" y="130" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">tiles</text>
+  <circle cx="224" cy="40" r="20" fill="#000000" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="224" cy="40" r="10" fill="#ef2216" stroke="#ffffff" stroke-width="2"/>
+  <text x="195" y="24" font-family="Arial, sans-serif" font-size="7" fill="#ffffff">ABSOLUTE</text>
+  <text x="203" y="59" font-family="Arial, sans-serif" font-size="7" fill="#ffffff">VACUUM</text>
+</svg>

@@ -1,0 +1,2706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GrainMark - Premium laser-engraved wooden portraits, quotes & keepsakes. Etched in Wood. Remembered Forever.">
+    <meta name="theme-color" content="#3B1F0C">
+    <meta property="og:title" content="GrainMark - Wooden Engraving Gifts">
+    <meta property="og:description" content="Premium handcrafted wooden engravings and personalized gifts">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200">
+    <title>GrainMark - Etched in Wood. Remembered Forever.</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ===== CSS VARIABLES & THEMING ===== */
+        :root {
+            --color-walnut: #3B1F0C;
+            --color-gold: #C8960C;
+            --color-cream: #F5ECD7;
+            --color-charcoal: #1A1A1A;
+            --color-amber: #E8A045;
+            --color-dark-brown: #2A1508;
+            
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Lato', sans-serif;
+            
+            --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-fast: all 0.15s ease-out;
+        }
+
+        /* ===== GLOBAL STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--color-cream);
+            background-color: var(--color-charcoal);
+            overflow-x: hidden;
+        }
+
+        /* ===== UTILITY CLASSES ===== */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section {
+            padding: 6rem 2rem;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--color-cream);
+            letter-spacing: -1px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            color: var(--color-amber);
+            margin-bottom: 4rem;
+            font-weight: 300;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUpStagger {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes shimmer {
+            0% {
+                background-position: -1000px 0;
+            }
+            100% {
+                background-position: 1000px 0;
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(200, 150, 12, 0.7);
+            }
+            50% {
+                box-shadow: 0 0 0 10px rgba(200, 150, 12, 0);
+            }
+        }
+
+        @keyframes floating {
+            0%, 100% {
+                transform: translateY(0px) translateX(0);
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.8;
+            }
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @keyframes burnCircle {
+            0% {
+                stroke-dashoffset: 565;
+            }
+            100% {
+                stroke-dashoffset: 0;
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes lineGrow {
+            from {
+                stroke-dashoffset: 100;
+            }
+            to {
+                stroke-dashoffset: 0;
+            }
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 2rem;
+            transition: all 0.3s ease;
+            background-color: transparent;
+        }
+
+        .navbar.scrolled {
+            background-color: rgba(26, 26, 26, 0.8);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .navbar-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--color-gold);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .navbar-logo svg {
+            width: 30px;
+            height: 30px;
+            fill: var(--color-gold);
+        }
+
+        .navbar-links {
+            display: flex;
+            gap: 3rem;
+            list-style: none;
+        }
+
+        .navbar-links a {
+            color: var(--color-cream);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .navbar-links a:hover {
+            color: var(--color-gold);
+        }
+
+        .navbar-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--color-gold);
+            transition: width 0.3s;
+        }
+
+        .navbar-links a:hover::after {
+            width: 100%;
+        }
+
+        .navbar-cta {
+            padding: 0.8rem 1.5rem;
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+            border: none;
+            border-radius: 25px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: var(--font-body);
+        }
+
+        .navbar-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(200, 150, 12, 0.3);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background-color: var(--color-gold);
+            border-radius: 2px;
+            transition: all 0.3s;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(10px, 10px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -7px);
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--color-cream);
+            overflow: hidden;
+            background: linear-gradient(rgba(20, 10, 5, 0.65), rgba(20, 10, 5, 0.65)),
+                        url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920') center/cover fixed;
+        }
+
+        .hero-particles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background-color: var(--color-amber);
+            border-radius: 50%;
+            opacity: 0.6;
+            animation: floating 8s ease-in-out infinite;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 900px;
+        }
+
+        .hero-eyebrow {
+            font-size: 0.9rem;
+            letter-spacing: 4px;
+            color: var(--color-gold);
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            font-weight: 700;
+        }
+
+        .hero-heading {
+            font-family: var(--font-heading);
+            font-size: clamp(3rem, 8vw, 5.5rem);
+            line-height: 1.15;
+            margin-bottom: 2rem;
+            color: var(--color-cream);
+            font-weight: 700;
+        }
+
+        .hero-heading .word {
+            display: inline-block;
+            animation: fadeInUp 0.8s ease-out backwards;
+        }
+
+        .hero-subtext {
+            font-size: clamp(1rem, 2vw, 1.3rem);
+            color: var(--color-cream);
+            margin-bottom: 3rem;
+            font-weight: 300;
+            line-height: 1.6;
+            animation: fadeInUp 0.8s ease-out 0.6s backwards;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease-out 0.8s backwards;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            font-size: 1rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            font-family: var(--font-body);
+        }
+
+        .btn-primary {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(200, 150, 12, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--color-gold);
+            border: 2px solid var(--color-gold);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+            transform: translateY(-3px);
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3;
+        }
+
+        .chevron {
+            width: 24px;
+            height: 24px;
+            border: 2px solid var(--color-gold);
+            border-top: none;
+            border-left: none;
+            transform: rotate(-45deg);
+            animation: bounce 2s infinite;
+        }
+
+        /* ===== FEATURES STRIP ===== */
+        .features {
+            background-color: var(--color-charcoal);
+            padding: 4rem 2rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            text-align: center;
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .feature-card:nth-child(1) { animation-delay: 0.1s; }
+        .feature-card:nth-child(2) { animation-delay: 0.2s; }
+        .feature-card:nth-child(3) { animation-delay: 0.3s; }
+        .feature-card:nth-child(4) { animation-delay: 0.4s; }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-gold);
+            font-size: 2.5rem;
+        }
+
+        .feature-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--color-cream);
+        }
+
+        .feature-card p {
+            color: #999;
+            line-height: 1.6;
+        }
+
+        /* ===== WOOD GRAIN DIVIDER ===== */
+        .wood-divider {
+            display: block;
+            width: 100%;
+            height: 50px;
+            background-color: inherit;
+        }
+
+        /* ===== CELEBRITY SECTION ===== */
+        .celebrities {
+            background-color: var(--color-walnut);
+            padding: 6rem 2rem;
+            position: relative;
+        }
+
+        .celebrities::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(232, 160, 69, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .carousel-container {
+            position: relative;
+            overflow: hidden;
+            margin: 0 auto;
+            max-width: 100%;
+        }
+
+        .carousel-track {
+            display: flex;
+            gap: 2rem;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            padding-bottom: 1rem;
+            scroll-snap-type: x mandatory;
+        }
+
+        .carousel-track::-webkit-scrollbar {
+            height: 4px;
+        }
+
+        .carousel-track::-webkit-scrollbar-track {
+            background: rgba(200, 150, 12, 0.1);
+        }
+
+        .carousel-track::-webkit-scrollbar-thumb {
+            background: var(--color-gold);
+            border-radius: 2px;
+        }
+
+        .carousel-card {
+            flex: 0 0 350px;
+            scroll-snap-align: start;
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #4a2818, #2a1508);
+            aspect-ratio: 1;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            transform-style: preserve-3d;
+            perspective: 800px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .carousel-card:hover {
+            box-shadow: 0 0 40px rgba(232, 160, 69, 0.5);
+        }
+
+        .carousel-card-image {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #5a3828, #3a2518);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: rgba(200, 150, 12, 0.3);
+            position: relative;
+        }
+
+        .carousel-card-info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(20, 10, 5, 0.95), transparent);
+            padding: 2rem 1.5rem 1.5rem;
+            color: var(--color-cream);
+            z-index: 2;
+        }
+
+        .carousel-card-name {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .carousel-card-category {
+            font-size: 0.9rem;
+            color: var(--color-gold);
+        }
+
+        .carousel-card-button {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: var(--transition-smooth);
+        }
+
+        .carousel-card:hover .carousel-card-button {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .view-button {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 700;
+            margin-top: 1rem;
+            transition: var(--transition-smooth);
+        }
+
+        .view-button:hover {
+            transform: scale(1.05);
+        }
+
+        .carousel-nav {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        .carousel-nav button {
+            width: 40px;
+            height: 40px;
+            border: 2px solid var(--color-gold);
+            background: transparent;
+            color: var(--color-gold);
+            border-radius: 50%;
+            cursor: pointer;
+            font-weight: 700;
+            transition: var(--transition-smooth);
+        }
+
+        .carousel-nav button:hover {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+        }
+
+        .carousel-dots {
+            display: flex;
+            gap: 0.7rem;
+        }
+
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: rgba(200, 150, 12, 0.3);
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .carousel-dot.active {
+            background-color: var(--color-gold);
+        }
+
+        /* ===== PRODUCTS SECTION ===== */
+        .products {
+            background: linear-gradient(135deg, #2A1508, #1A1A1A);
+            padding: 6rem 2rem;
+        }
+
+        .filter-tabs {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 4rem;
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        .filter-tab {
+            padding: 0.8rem 1.8rem;
+            border: 2px solid var(--color-gold);
+            background: transparent;
+            color: var(--color-gold);
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: 700;
+            transition: var(--transition-smooth);
+        }
+
+        .filter-tab.active {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+        }
+
+        .filter-tab:hover {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            position: relative;
+            background: linear-gradient(135deg, #4a2818, #2a1508);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            transform-style: preserve-3d;
+            perspective: 800px;
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .product-card:nth-child(1) { animation-delay: 0.1s; }
+        .product-card:nth-child(2) { animation-delay: 0.2s; }
+        .product-card:nth-child(3) { animation-delay: 0.3s; }
+        .product-card:nth-child(4) { animation-delay: 0.1s; }
+        .product-card:nth-child(5) { animation-delay: 0.2s; }
+        .product-card:nth-child(6) { animation-delay: 0.3s; }
+
+        .product-card:hover {
+            box-shadow: 0 20px 50px rgba(232, 160, 69, 0.3);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            z-index: 2;
+        }
+
+        .product-image {
+            width: 100%;
+            aspect-ratio: 4/5;
+            background: linear-gradient(135deg, #5a3828 0%, #3a2518 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: rgba(200, 150, 12, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            animation: shimmer 2s infinite;
+        }
+
+        .product-info {
+            padding: 2rem;
+        }
+
+        .product-name {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            color: var(--color-cream);
+            margin-bottom: 0.8rem;
+        }
+
+        .product-description {
+            color: #999;
+            font-size: 0.95rem;
+            margin-bottom: 1.2rem;
+            line-height: 1.5;
+        }
+
+        .product-price {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--color-gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .product-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .product-buttons button {
+            flex: 1;
+            padding: 0.8rem;
+            border: 2px solid var(--color-gold);
+            background: transparent;
+            color: var(--color-gold);
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 700;
+            transition: var(--transition-smooth);
+        }
+
+        .product-buttons button:first-child {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+        }
+
+        .product-buttons button:hover {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+        }
+
+        .wishlist-btn {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(200, 150, 12, 0.2);
+            border: 2px solid var(--color-gold);
+            color: var(--color-gold);
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-smooth);
+            z-index: 2;
+        }
+
+        .wishlist-btn:hover {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+            transform: scale(1.1);
+        }
+
+        .wishlist-btn.active {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+        }
+
+        /* ===== HOW IT WORKS ===== */
+        .how-it-works {
+            background-color: var(--color-charcoal);
+            padding: 6rem 2rem;
+            position: relative;
+        }
+
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--color-gold) 0%, var(--color-gold) 50%, transparent 100%);
+            z-index: 0;
+            animation: lineGrow 2s ease-out forwards;
+        }
+
+        .timeline-step {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .timeline-step:nth-child(1) { animation-delay: 0.1s; }
+        .timeline-step:nth-child(2) { animation-delay: 0.2s; }
+        .timeline-step:nth-child(3) { animation-delay: 0.3s; }
+        .timeline-step:nth-child(4) { animation-delay: 0.4s; }
+
+        .timeline-number {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--color-gold), var(--color-amber));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            color: var(--color-walnut);
+            margin: 0 auto 1.5rem;
+        }
+
+        .timeline-step h3 {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            color: var(--color-cream);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-step p {
+            color: #999;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        /* ===== CUSTOM ORDER CTA ===== */
+        .custom-cta {
+            position: relative;
+            padding: 8rem 2rem;
+            min-height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--color-cream);
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(20, 10, 5, 0.8), rgba(20, 10, 5, 0.8)),
+                        url('https://images.unsplash.com/photo-1493516861247-47e62c7f7e29?w=1920') center/cover;
+        }
+
+        .custom-cta-content {
+            text-align: center;
+            max-width: 700px;
+            z-index: 2;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .custom-cta h2 {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 1.5rem;
+            color: var(--color-cream);
+        }
+
+        .custom-cta p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #ddd;
+            margin-bottom: 2.5rem;
+        }
+
+        .custom-cta .btn-primary {
+            display: inline-block;
+            animation: pulse 2s infinite;
+        }
+
+        /* ===== TESTIMONIALS ===== */
+        .testimonials {
+            background: radial-gradient(circle at 50% 0%, rgba(200, 150, 12, 0.1), transparent),
+                        linear-gradient(135deg, #2A1508, #1A1A1A);
+            padding: 6rem 2rem;
+            position: relative;
+        }
+
+        .testimonials::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle, rgba(200, 150, 12, 0.05) 1px, transparent 1px);
+            background-size: 50px 50px;
+            pointer-events: none;
+        }
+
+        .testimonial-carousel {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-card {
+            text-align: center;
+            opacity: 0;
+            position: absolute;
+            width: 100%;
+            animation: slideInRight 0.6s ease-out forwards;
+        }
+
+        .testimonial-card.active {
+            position: relative;
+            opacity: 1;
+        }
+
+        .testimonial-quote {
+            font-size: 1.2rem;
+            color: var(--color-cream);
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        .testimonial-stars {
+            color: var(--color-gold);
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-author {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            color: var(--color-cream);
+            margin-bottom: 0.3rem;
+        }
+
+        .testimonial-location {
+            font-size: 0.9rem;
+            color: var(--color-amber);
+        }
+
+        .testimonial-nav {
+            display: flex;
+            gap: 0.8rem;
+            justify-content: center;
+            margin-top: 3rem;
+        }
+
+        .testimonial-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: rgba(200, 150, 12, 0.3);
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .testimonial-dot.active {
+            background-color: var(--color-gold);
+        }
+
+        /* ===== MATERIALS SECTION ===== */
+        .materials {
+            background-color: var(--color-charcoal);
+            padding: 6rem 2rem;
+        }
+
+        .materials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .material-card {
+            perspective: 1000px;
+            height: 400px;
+            cursor: pointer;
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .material-card:nth-child(1) { animation-delay: 0.1s; }
+        .material-card:nth-child(2) { animation-delay: 0.2s; }
+        .material-card:nth-child(3) { animation-delay: 0.3s; }
+        .material-card:nth-child(4) { animation-delay: 0.4s; }
+
+        .material-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .material-card:hover .material-card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .material-card-front,
+        .material-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .material-card-front {
+            background: linear-gradient(135deg, #5a3828, #3a2518);
+            color: var(--color-cream);
+        }
+
+        .material-card-back {
+            background: linear-gradient(135deg, var(--color-gold), var(--color-amber));
+            color: var(--color-walnut);
+            transform: rotateY(180deg);
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .material-name {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .material-characteristic {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .material-price {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-top: 1rem;
+        }
+
+        .material-info {
+            font-size: 0.95rem;
+            margin-top: 1rem;
+            line-height: 1.6;
+        }
+
+        /* ===== GALLERY SECTION ===== */
+        .gallery {
+            background: linear-gradient(135deg, #2A1508, #1A1A1A);
+            padding: 6rem 2rem;
+        }
+
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            aspect-ratio: 4/5;
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: pointer;
+            position: relative;
+            background: linear-gradient(135deg, #5a3828, #3a2518);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: rgba(200, 150, 12, 0.2);
+            animation: fadeInUp 0.6s ease-out backwards;
+        }
+
+        .gallery-item:nth-child(1) { animation-delay: 0.1s; }
+        .gallery-item:nth-child(2) { animation-delay: 0.15s; }
+        .gallery-item:nth-child(3) { animation-delay: 0.2s; }
+        .gallery-item:nth-child(4) { animation-delay: 0.1s; }
+        .gallery-item:nth-child(5) { animation-delay: 0.15s; }
+        .gallery-item:nth-child(6) { animation-delay: 0.2s; }
+        .gallery-item:nth-child(7) { animation-delay: 0.1s; }
+        .gallery-item:nth-child(8) { animation-delay: 0.15s; }
+        .gallery-item:nth-child(9) { animation-delay: 0.2s; }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(20, 10, 5, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay-icon {
+            color: var(--color-gold);
+            font-size: 3rem;
+        }
+
+        .gallery-item-border {
+            border: 4px solid rgba(200, 150, 12, 0.3);
+            width: 100%;
+            height: 100%;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background-color: var(--color-walnut);
+            padding: 4rem 2rem 2rem;
+            border-top: 1px solid rgba(200, 150, 12, 0.2);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 0 auto 3rem;
+        }
+
+        .footer-section h3 {
+            font-family: var(--font-heading);
+            color: var(--color-gold);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-section a {
+            display: block;
+            color: #ccc;
+            text-decoration: none;
+            margin-bottom: 0.8rem;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--color-gold);
+        }
+
+        .footer-tagline {
+            color: var(--color-amber);
+            margin: 1rem 0;
+            font-style: italic;
+            font-size: 0.95rem;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(200, 150, 12, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-gold);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .social-icon:hover {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+        }
+
+        .newsletter-input {
+            display: flex;
+            gap: 0.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .newsletter-input input {
+            flex: 1;
+            padding: 0.8rem 1rem;
+            border: none;
+            border-radius: 6px;
+            font-family: var(--font-body);
+        }
+
+        .newsletter-input button {
+            padding: 0.8rem 1.5rem;
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+            border: none;
+            border-radius: 6px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .newsletter-input button:hover {
+            transform: translateY(-2px);
+        }
+
+        .footer-tagline-newsletter {
+            font-size: 0.85rem;
+            color: #999;
+            margin-top: 0.8rem;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(200, 150, 12, 0.2);
+            padding-top: 2rem;
+            text-align: center;
+            color: #999;
+        }
+
+        .payment-icons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin: 1rem 0;
+        }
+
+        .payment-icon {
+            width: 40px;
+            height: 26px;
+            background-color: var(--color-cream);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: var(--color-walnut);
+        }
+
+        /* ===== MINI CART ===== */
+        .cart-btn {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 100;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+            border: none;
+            cursor: pointer;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-smooth);
+            box-shadow: 0 8px 25px rgba(200, 150, 12, 0.4);
+        }
+
+        .cart-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .cart-badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--color-walnut);
+            color: var(--color-gold);
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .cart-drawer {
+            position: fixed;
+            right: -400px;
+            top: 0;
+            width: 400px;
+            height: 100vh;
+            background-color: var(--color-walnut);
+            box-shadow: -5px 0 25px rgba(0, 0, 0, 0.5);
+            z-index: 999;
+            transition: right 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+            max-width: 90vw;
+        }
+
+        .cart-drawer.open {
+            right: 0;
+        }
+
+        .cart-header {
+            padding: 2rem;
+            border-bottom: 1px solid rgba(200, 150, 12, 0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cart-close {
+            background: none;
+            border: none;
+            color: var(--color-gold);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .cart-items {
+            flex: 1;
+            padding: 1.5rem;
+            overflow-y: auto;
+        }
+
+        .cart-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(200, 150, 12, 0.1);
+        }
+
+        .cart-item-image {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #5a3828, #3a2518);
+            border-radius: 8px;
+            flex-shrink: 0;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-name {
+            color: var(--color-cream);
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+
+        .cart-item-price {
+            color: var(--color-gold);
+            font-weight: 700;
+        }
+
+        .cart-item-remove {
+            color: #999;
+            font-size: 0.85rem;
+            cursor: pointer;
+            margin-top: 0.5rem;
+            transition: color 0.3s;
+        }
+
+        .cart-item-remove:hover {
+            color: var(--color-gold);
+        }
+
+        .quantity-stepper {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 0.8rem;
+            align-items: center;
+        }
+
+        .quantity-stepper button {
+            width: 28px;
+            height: 28px;
+            border: 1px solid var(--color-gold);
+            background: transparent;
+            color: var(--color-gold);
+            cursor: pointer;
+            border-radius: 4px;
+            transition: var(--transition-smooth);
+        }
+
+        .quantity-stepper button:hover {
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+        }
+
+        .quantity-display {
+            width: 40px;
+            text-align: center;
+            color: var(--color-cream);
+        }
+
+        .cart-footer {
+            padding: 2rem;
+            border-top: 1px solid rgba(200, 150, 12, 0.2);
+        }
+
+        .cart-subtotal {
+            display: flex;
+            justify-content: space-between;
+            color: var(--color-cream);
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            padding: 1rem;
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            font-family: var(--font-body);
+        }
+
+        .checkout-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(200, 150, 12, 0.3);
+        }
+
+        /* ===== TOAST NOTIFICATION ===== */
+        .toast {
+            position: fixed;
+            bottom: 80px;
+            right: 2rem;
+            background-color: var(--color-gold);
+            color: var(--color-walnut);
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 700;
+            animation: slideInRight 0.3s ease-out, slideInRight 0.3s ease-in 2.7s reverse;
+            z-index: 98;
+        }
+
+        /* ===== LOADING SCREEN ===== */
+        .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--color-walnut), var(--color-charcoal));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            animation: fadeOut 0.5s ease-out 1.5s forwards;
+        }
+
+        @keyframes fadeOut {
+            to {
+                opacity: 0;
+                pointer-events: none;
+            }
+        }
+
+        .loader {
+            position: relative;
+            width: 100px;
+            height: 100px;
+        }
+
+        .loader svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .loader-circle {
+            fill: none;
+            stroke: var(--color-gold);
+            stroke-width: 3;
+            stroke-dasharray: 565;
+            animation: burnCircle 1.5s ease-out forwards;
+            transform-origin: center;
+        }
+
+        .loader-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            color: var(--color-gold);
+            white-space: nowrap;
+            z-index: 2;
+        }
+
+        /* ===== SCROLL REVEAL ANIMATION ===== */
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+
+        .scroll-reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 1024px) {
+            .navbar-links {
+                gap: 2rem;
+            }
+
+            .carousel-card {
+                flex: 0 0 280px;
+            }
+
+            .timeline::before {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .navbar-cta {
+                display: none;
+            }
+
+            .navbar.mobile-menu-open .navbar-links {
+                display: flex;
+                position: absolute;
+                flex-direction: column;
+                top: 70px;
+                right: 0;
+                background-color: rgba(26, 26, 26, 0.95);
+                padding: 2rem;
+                min-width: 250px;
+                gap: 1.5rem;
+                border-bottom: 1px solid rgba(200, 150, 12, 0.2);
+            }
+
+            .hero-heading {
+                font-size: 2.5rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .button-full {
+                width: 100%;
+            }
+
+            .carousel-card {
+                flex: 0 0 100%;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials {
+                min-height: 400px;
+            }
+
+            .materials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .cart-drawer {
+                width: 100%;
+                right: -100%;
+            }
+
+            .custom-cta {
+                padding: 4rem 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section {
+                padding: 3rem 1rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .hero-heading {
+                font-size: 1.8rem;
+            }
+
+            .materials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .filter-tabs {
+                gap: 0.5rem;
+            }
+
+            .filter-tab {
+                padding: 0.6rem 1rem;
+                font-size: 0.85rem;
+            }
+
+            .cart-btn {
+                width: 50px;
+                height: 50px;
+                bottom: 1rem;
+                right: 1rem;
+                font-size: 1.2rem;
+            }
+
+            .cart-drawer {
+                width: 100%;
+            }
+
+            .product-image {
+                aspect-ratio: auto;
+                min-height: 250px;
+            }
+        }
+
+        /* ===== DISABLE 3D TILT ON TOUCH DEVICES ===== */
+        @media (hover: none) {
+            .carousel-card, .product-card, .material-card {
+                --webkit-transform: none;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== LOADING SCREEN ===== -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <svg viewBox="0 0 100 100">
+                <circle class="loader-circle" cx="50" cy="50" r="45"></circle>
+            </svg>
+            <div class="loader-text">GrainMark</div>
+        </div>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="navbar-logo">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="3" width="18" height="18" rx="2" fill="currentColor" opacity="0.2"/>
+                <path d="M3 5h18M3 9h18M3 13h18M3 17h18" stroke="currentColor" stroke-width="1" fill="none"/>
+            </svg>
+            GrainMark
+        </a>
+        
+        <ul class="navbar-links" id="navbarLinks">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#celebrities">Collections</a></li>
+            <li><a href="#celebrities">Celebrities</a></li>
+            <li><a href="#custom-cta">Custom Order</a></li>
+            <li><a href="#footer">About</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+
+        <button class="navbar-cta">Order Now</button>
+        
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-particles" id="heroParticles"></div>
+        
+        <div class="hero-content">
+            <div class="hero-eyebrow">✦ Handcrafted Wooden Engravings ✦</div>
+            
+            <h1 class="hero-heading">
+                <span class="word">Art That</span>
+                <span class="word">Lasts.</span>
+                <span class="word">Gifts They'll</span>
+                <span class="word">Never</span>
+                <span class="word">Forget.</span>
+            </h1>
+            
+            <p class="hero-subtext">
+                Premium laser-engraved wooden portraits, quotes & keepsakes — crafted for the moments that matter.
+            </p>
+            
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Shop Collection</button>
+                <button class="btn btn-secondary">Custom Engraving</button>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="chevron"></div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES STRIP ===== -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🪵</div>
+                    <h3>100% Natural Wood</h3>
+                    <p>Walnut, oak, maple & cherry wood options</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Laser Precision</h3>
+                    <p>Sub-millimeter engraving accuracy</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎁</div>
+                    <h3>Gift-Ready Packaging</h3>
+                    <p>Premium box with ribbon included</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Ships in 3–5 Days</h3>
+                    <p>Express delivery available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CELEBRITY SECTION ===== -->
+    <section class="celebrities" id="celebrities">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Icons, Immortalized in Wood</h2>
+            <p class="section-subtitle scroll-reveal">From legends to icons — own a handcrafted portrait of your favorite celebrity</p>
+
+            <div class="carousel-container">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Music Icons -->
+                    <div class="carousel-card">
+                        <div class="carousel-card-image">🎵</div>
+                        <div class="carousel-card-info">
+                            <div class="carousel-card-name">Freddie Mercury</div>
+                            <div class="carousel-card-category">Music Legend</div>
+                            <div class="carousel-card-button">
+                                <button class="view-button">View & Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-card">
+                        <div class="carousel-card-image">🎵</div>
+                        <div class="carousel-card-info">
+                            <div class="carousel-card-name">Michael Jackson</div>
+                            <div class="carousel-card-category">Music Icon</div>
+                            <div class="carousel-card-button">
+                                <button class="view-button">View & Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-card">
+                        <div class="carousel-card-image">🎵</div>
+                        <div class="carousel-card-info">
+                            <div class="carousel-card-name">Elvis Presley</div>
+                            <div class="carousel-card-category">Music Legend</div>
+                            <div class="carousel-card-button">
+                                <button class="view-button">View & Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-card">
+                        <div class="carousel-card-image">🎵</div>
+                        <div class="carousel-card-info">
+                            <div class="carousel-card-name">Bob Marley</div>
+                            <div class="carousel-card-category">Music Icon</div>
+                            <div class="carousel-card-button">
+                                <button class="view-button">View & Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-card">
+                        <div class="carousel-card-image">🎬</div>
+                        <div class="carousel-card-info">
+                            <div class="carousel-card-name">Marilyn Monroe</div>
+                            <div class="carousel-card-category">Cinema Icon</div>
+                            <div class="carousel-card-button">
+                                <button class="view-button">View & Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-card">
+                        <div class="carousel-card-image">🎬</div>
+                        <div class="carousel-card-info">
+                            <div class="carousel-card-name">James Dean</div>
+                            <div class="carousel-card-category">Cinema Legend</div>
+                            <div class="carousel-card-button">
+                                <button class="view-button">View & Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-card">
+                        <div class="carousel-card-image">⚽</div>
+                        <div class="carousel-card-info">
+                            <div class="carousel-card-name">Cristiano Ronaldo</div>
+                            <div class="carousel-card-category">Sports Icon</div>
+                            <div class="carousel-card-button">
+                                <button class="view-button">View & Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-card">
+                        <div class="carousel-card-image">⚽</div>
+                        <div class="carousel-card-info">
+                            <div class="carousel-card-name">Muhammad Ali</div>
+                            <div class="carousel-card-category">Sports Legend</div>
+                            <div class="carousel-card-button">
+                                <button class="view-button">View & Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-card">
+                        <div class="carousel-card-image">🧠</div>
+                        <div class="carousel-card-info">
+                            <div class="carousel-card-name">Albert Einstein</div>
+                            <div class="carousel-card-category">Scientist</div>
+                            <div class="carousel-card-button">
+                                <button class="view-button">View & Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-nav">
+                <button id="carouselPrev">←</button>
+                <div class="carousel-dots" id="carouselDots"></div>
+                <button id="carouselNext">→</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRODUCTS SECTION ===== -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Our Collections</h2>
+
+            <div class="filter-tabs scroll-reveal" id="filterTabs">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="portraits">Portraits</button>
+                <button class="filter-tab" data-filter="quotes">Quotes & Verses</button>
+                <button class="filter-tab" data-filter="couples">Couples & Family</button>
+                <button class="filter-tab" data-filter="pets">Pets</button>
+                <button class="filter-tab" data-filter="custom">Custom</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <div class="product-card" data-category="portraits">
+                    <button class="wishlist-btn">♡</button>
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-image">🖼️</div>
+                    <div class="product-info">
+                        <h3 class="product-name">Celebrity Portrait Plaque</h3>
+                        <p class="product-description">12×10 inch walnut, laser portrait</p>
+                        <div class="product-price">₹1,899</div>
+                        <div class="product-buttons">
+                            <button>Add to Cart</button>
+                            <button>Customize</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="couples">
+                    <button class="wishlist-btn">♡</button>
+                    <div class="product-image">💕</div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wedding Memory Frame</h3>
+                        <p class="product-description">Couple names + date engraved</p>
+                        <div class="product-price">₹2,499</div>
+                        <div class="product-buttons">
+                            <button>Add to Cart</button>
+                            <button>Customize</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="quotes">
+                    <button class="wishlist-btn">♡</button>
+                    <div class="product-badge">New</div>
+                    <div class="product-image">📜</div>
+                    <div class="product-info">
+                        <h3 class="product-name">Inspirational Quote Board</h3>
+                        <p class="product-description">Custom quote on maple wood</p>
+                        <div class="product-price">₹1,299</div>
+                        <div class="product-buttons">
+                            <button>Add to Cart</button>
+                            <button>Customize</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="pets">
+                    <button class="wishlist-btn">♡</button>
+                    <div class="product-image">🐾</div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pet Portrait Engraving</h3>
+                        <p class="product-description">Your pet's portrait on oak</p>
+                        <div class="product-price">₹1,699</div>
+                        <div class="product-buttons">
+                            <button>Add to Cart</button>
+                            <button>Customize</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="couples">
+                    <button class="wishlist-btn">♡</button>
+                    <div class="product-image">👨‍👩‍👧‍👦</div>
+                    <div class="product-info">
+                        <h3 class="product-name">Family Name Signboard</h3>
+                        <p class="product-description">Surname + family tree design</p>
+                        <div class="product-price">₹2,199</div>
+                        <div class="product-buttons">
+                            <button>Add to Cart</button>
+                            <button>Customize</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="custom">
+                    <button class="wishlist-btn">♡</button>
+                    <div class="product-image">🔑</div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mini Keychain Engraving</h3>
+                        <p class="product-description">Personalized name/message</p>
+                        <div class="product-price">₹499</div>
+                        <div class="product-buttons">
+                            <button>Add to Cart</button>
+                            <button>Customize</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">From Idea to Heirloom</h2>
+
+            <div class="timeline">
+                <div class="timeline-step">
+                    <div class="timeline-number">1</div>
+                    <h3>📤 Upload Your Photo or Choose a Design</h3>
+                    <p>Share your vision with us</p>
+                </div>
+                <div class="timeline-step">
+                    <div class="timeline-number">2</div>
+                    <h3>🎨 We Craft Your Digital Proof</h3>
+                    <p>Review in 24hrs</p>
+                </div>
+                <div class="timeline-step">
+                    <div class="timeline-number">3</div>
+                    <h3>🪵 Laser Engraved on Premium Wood</h3>
+                    <p>Precision craftsmanship</p>
+                </div>
+                <div class="timeline-step">
+                    <div class="timeline-number">4</div>
+                    <h3>📦 Delivered to Your Door in Gift Box</h3>
+                    <p>Ready to impress</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CUSTOM ORDER CTA ===== -->
+    <section class="custom-cta" id="custom-cta">
+        <div class="custom-cta-content">
+            <h2>Make It Yours — 100% Custom Engravings</h2>
+            <p>Have a photo, a quote, or an idea? We'll turn it into a one-of-a-kind wooden keepsake.</p>
+            <button class="btn btn-primary">Start Your Custom Order →</button>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Words from Our Customers</h2>
+
+            <div class="testimonial-carousel">
+                <div class="testimonial-card active">
+                    <p class="testimonial-quote">"The quality is insane! It arrived in perfect condition and looks even better than the photos. Can't wait to order more gifts!"</p>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-author">Sarah Johnson</p>
+                    <p class="testimonial-location">Mumbai, India</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"My husband cried when he saw his portrait on the wood. This is the best anniversary gift I could have given him."</p>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-author">Priya Sharma</p>
+                    <p class="testimonial-location">Delhi, India</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"Customer service was amazing. They helped me customize everything perfectly. Worth every rupee!"</p>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-author">Rajesh Patel</p>
+                    <p class="testimonial-location">Bangalore, India</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"I've gifted three of these to friends and family. Everyone loves them. GrainMark is my go-to for premium gifts now!"</p>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-author">Anjali Verma</p>
+                    <p class="testimonial-location">Hyderabad, India</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">"The engraving detail is incredible. It's like art. My office display looks so professional and elegant now."</p>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-author">Vikram Singh</p>
+                    <p class="testimonial-location">Pune, India</p>
+                </div>
+            </div>
+
+            <div class="testimonial-nav">
+                <div class="testimonial-dot active" data-index="0"></div>
+                <div class="testimonial-dot" data-index="1"></div>
+                <div class="testimonial-dot" data-index="2"></div>
+                <div class="testimonial-dot" data-index="3"></div>
+                <div class="testimonial-dot" data-index="4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MATERIALS SECTION ===== -->
+    <section class="materials" id="materials">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Crafted from Nature's Finest</h2>
+
+            <div class="materials-grid">
+                <div class="material-card">
+                    <div class="material-card-inner">
+                        <div class="material-card-front">
+                            <div class="material-name">Walnut</div>
+                            <p class="material-characteristic">Dark & dramatic. Best for portraits.</p>
+                        </div>
+                        <div class="material-card-back">
+                            <div class="material-price">+ ₹200</div>
+                            <p class="material-info">Premium dark wood with deep grain. Perfect for high-contrast engravings and portrait work.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="material-card">
+                    <div class="material-card-inner">
+                        <div class="material-card-front">
+                            <div class="material-name">Oak</div>
+                            <p class="material-characteristic">Sturdy & timeless. Most popular.</p>
+                        </div>
+                        <div class="material-card-back">
+                            <div class="material-price">Base Price</div>
+                            <p class="material-info">Classic light wood with distinct grain pattern. Versatile for all designs and finishes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="material-card">
+                    <div class="material-card-inner">
+                        <div class="material-card-front">
+                            <div class="material-name">Maple</div>
+                            <p class="material-characteristic">Light & elegant. Best for quotes.</p>
+                        </div>
+                        <div class="material-card-back">
+                            <div class="material-price">+ ₹150</div>
+                            <p class="material-info">Pale, smooth surface ideal for text and detailed engravings. Premium aesthetic feel.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="material-card">
+                    <div class="material-card-inner">
+                        <div class="material-card-front">
+                            <div class="material-name">Cherry</div>
+                            <p class="material-characteristic">Warm & rich. Luxury choice.</p>
+                        </div>
+                        <div class="material-card-back">
+                            <div class="material-price">+ ₹300</div>
+                            <p class="material-info">Warm reddish-brown wood with beautiful grain. Premium gift quality and durability.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">From Our Workshop</h2>
+
+            <div class="masonry-grid">
+                <div class="gallery-item scroll-reveal">
+                    🎨
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">♥</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    🖼️
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">♥</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    🪵
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">♥</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    ✨
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">♥</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    💎
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">♥</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    🎁
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">♥</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    📸
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">♥</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    🌟
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">♥</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    ⭐
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-icon">♥</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div style="display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem;">
+                        <svg style="width: 30px; height: 30px; fill: var(--color-gold);" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="18" height="18" rx="2" fill="currentColor" opacity="0.2"/>
+                            <path d="M3 5h18M3 9h18M3 13h18M3 17h18" stroke="currentColor" stroke-width="1" fill="none"/>
+                        </svg>
+                        <div style="font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-gold);">GrainMark</div>
+                    </div>
+                    <p class="footer-tagline">Etched in Wood. Remembered Forever.</p>
+                    <p style="color: #999; line-height: 1.6; margin-bottom: 1.5rem;">Premium laser-engraved wooden portraits, quotes & keepsakes — crafted for the moments that matter.</p>
+                    <div class="social-icons">
+                        <div class="social-icon">f</div>
+                        <div class="social-icon">📷</div>
+                        <div class="social-icon">P</div>
+                        <div class="social-icon">W</div>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="#hero">Home</a>
+                    <a href="#celebrities">Collections</a>
+                    <a href="#products">Shop</a>
+                    <a href="#custom-cta">Custom Order</a>
+                    <a href="#">FAQs</a>
+                    <a href="#">Shipping Policy</a>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Customer Care</h3>
+                    <a href="mailto:hello@grainmark.com">hello@grainmark.com</a>
+                    <a href="tel:+919876543210">+91 98765 43210</a>
+                    <a href="#">WhatsApp Chat</a>
+                    <p style="color: #999; margin-top: 1.5rem; font-size: 0.95rem;">Mon–Fri: 9 AM–6 PM IST<br>Sat–Sun: 10 AM–4 PM IST</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p style="color: #999; margin-bottom: 1rem; font-size: 0.95rem;">Join 10,000+ gift lovers and craftsmen</p>
+                    <div class="newsletter-input">
+                        <input type="email" placeholder="Your email">
+                        <button>Subscribe</button>
+                    </div>
+                    <p class="footer-tagline-newsletter">We'll never spam. Unsubscribe anytime.</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p style="margin-bottom: 1rem;">© 2024 GrainMark. All rights reserved. Handcrafted with love.</p>
+                <div class="payment-icons">
+                    <div class="payment-icon">Visa</div>
+                    <div class="payment-icon">MC</div>
+                    <div class="payment-icon">UPI</div>
+                    <div class="payment-icon">RPay</div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== MINI CART ===== -->
+    <button class="cart-btn" id="cartBtn">
+        🛒
+        <div class="cart-badge" id="cartBadge">0</div>
+    </button>
+
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3 style="font-family: var(--font-heading); color: var(--color-cream);">Your Cart</h3>
+            <button class="cart-close" id="cartClose">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p style="color: #999; text-align: center; padding: 2rem;">Your cart is empty</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal:</span>
+                <span id="cartSubtotal">₹0</span>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // ===== GLOBAL STATE =====
+        const appState = {
+            cart: [],
+            wishlist: [],
+            currentTestimonial: 0,
+            cartTotal: 0
+        };
+
+        // ===== DOM ELEMENTS =====
+        const navbar = document.getElementById('navbar');
+        const hamburger = document.getElementById('hamburger');
+        const navbarLinks = document.getElementById('navbarLinks');
+        const cartBtn = document.getElementById('cartBtn');
+        const cartDrawer = document.getElementById('cartDrawer');
+        const cartClose = document.getElementById('cartClose');
+        const heroWords = document.querySelectorAll('.hero-heading .word');
+        const carouselTrack = document.getElementById('carouselTrack');
+        const carouselPrev = document.getElementById('carouselPrev');
+        const carouselNext = document.getElementById('carouselNext');
+        const carouselCards = document.querySelectorAll('.carousel-card');
+        const filterTabs = document.querySelectorAll('.filter-tab');
+        const productCards = document.querySelectorAll('.product-card');
+        const heroParticles = document.getElementById('heroParticles');
+        const loadingScreen = document.getElementById('loadingScreen');
+
+        // ===== LOADING SCREEN =====
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                loadingScreen.style.animation = 'fadeOut 0.5s ease-out forwards';
+            }, 1500);
+        });
+
+        // ===== HERO PARTICLES =====
+        function createParticles() {
+            const particleCount = 25;
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDuration = (8 + Math.random() * 4) + 's';
+                particle.style.animationDelay = Math.random() * 3 + 's';
+                heroParticles.appendChild(particle);
+            }
+        }
+
+        // ===== NAVBAR SCROLL EFFECT =====
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 80) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ===== HAMBURGER MENU =====
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navbar.classList.toggle('mobile-menu-open');
+        });
+
+        navbarLinks.addEventListener('click', (e) => {
+            if (e.target.tagName === 'A') {
+                hamburger.classList.remove('active');
+                navbar.classList.remove('mobile-menu-open');
+            }
+        });
+
+        // ===== HERO TEXT ANIMATION =====
+        heroWords.forEach((word, index) => {
+            word.style.animationDelay = (index * 0.15) + 's';
+        });
+
+        // ===== CAROUSEL FUNCTIONALITY =====
+        let carouselIndex = 0;
+        const cardsPerView = 3;
+
+        function updateCarouselDots() {
+            const dotsContainer = document.getElementById('carouselDots');
+            dotsContainer.innerHTML = '';
+            const totalDots = Math.ceil(carouselCards.length / 1);
+            for (let i = 0; i < totalDots; i++) {
+                const dot = document.createElement('div');
+                dot.className = 'carousel-dot' + (i === carouselIndex ? ' active' : '');
+                dot.addEventListener('click', () => {
+                    carouselIndex = i;
+                    scrollCarousel();
+                    updateCarouselDots();
+                });
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        function scrollCarousel() {
+            const cardWidth = carouselCards[0].scrollWidth + 32; // includes gap
+            const scrollAmount = carouselIndex * cardWidth;
+            carouselTrack.scrollLeft = scrollAmount;
+        }
+
+        carouselPrev.addEventListener('click', () => {
+            carouselIndex = Math.max(0, carouselIndex - 1);
+            scrollCarousel();
+            updateCarouselDots();
+        });
+
+        carouselNext.addEventListener('click', () => {
+            carouselIndex = Math.min(carouselCards.length - 1, carouselIndex + 1);
+            scrollCarousel();
+            updateCarouselDots();
+        });
+
+        updateCarouselDots();
+
+        // ===== 3D TILT EFFECT =====
+        function setupTilt(elements) {
+            elements.forEach(el => {
+                el.addEventListener('mousemove', (e) => {
+                    if (window.matchMedia('(hover: hover)').matches) {
+                        const rect = el.getBoundingClientRect();
+                        const x = e.clientX - rect.left;
+                        const y = e.clientY - rect.top;
+                        const centerX = rect.width / 2;
+                        const centerY = rect.height / 2;
+                        const rotateX = (y - centerY) / 10;
+                        const rotateY = (centerX - x) / 10;
+                        
+                        el.style.transform = `perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+                    }
+                });
+
+                el.addEventListener('mouseleave', () => {
+                    el.style.transform = 'perspective(800px) rotateX(0) rotateY(0) scale(1)';
+                });
+            });
+        }
+
+        setupTilt(carouselCards);
+        setupTilt(productCards);
+
+        // ===== PRODUCT FILTERING =====
+        filterTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                filterTabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                const filterValue = tab.dataset.filter;
+
+                productCards.forEach(card => {
+                    const category = card.dataset.category;
+                    if (filterValue === 'all' || category === filterValue) {
+                        card.style.display = 'flex';
+                        card.style.flexDirection = 'column';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'scale(1)';
+                        }, 10);
+                    } else {
+                        card.style.opacity = '0.3';
+                        card.style.transform = 'scale(0.9)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // ===== SCROLL REVEAL =====
+        const scrollRevealElements = document.querySelectorAll('.scroll-reveal');
+
+        const revealOptions = {
+            threshold: 0.15
+        };
+
+        const revealOnScroll = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealOnScroll.unobserve(entry.target);
+                }
+            });
+        }, revealOptions);
+
+        scrollRevealElements.forEach(element => {
+            revealOnScroll.observe(element);
+        });
+
+        // ===== TESTIMONIALS CAROUSEL =====
+        const testimonialDots = document.querySelectorAll('.testimonial-dot');
+        const testimonialCards = document.querySelectorAll('.testimonial-card');
+
+        function showTestimonial(index) {
+            testimonialCards.forEach(card => card.classList.remove('active'));
+            testimonialDots.forEach(dot => dot.classList.remove('active'));
+            
+            testimonialCards[index].classList.add('active');
+            testimonialDots[index].classList.add('active');
+        }
+
+        testimonialDots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                appState.currentTestimonial = parseInt(dot.dataset.index);
+                showTestimonial(appState.currentTestimonial);
+            });
+        });
+
+        // Auto-rotate testimonials
+        setInterval(() => {
+            appState.currentTestimonial = (appState.currentTestimonial + 1) % testimonialCards.length;
+            showTestimonial(appState.currentTestimonial);
+        }, 4000);
+
+        // ===== CART FUNCTIONALITY =====
+        cartBtn.addEventListener('click', () => {
+            cartDrawer.classList.add('open');
+        });
+
+        cartClose.addEventListener('click', () => {
+            cartDrawer.classList.remove('open');
+        });
+
+        productCards.forEach(card => {
+            const buttons = card.querySelectorAll('button');
+            const addToCartBtn = buttons[buttons.length - 2]; // "Add to Cart" button
+            const wishlistBtn = card.querySelector('.wishlist-btn');
+
+            addToCartBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const productName = card.querySelector('.product-name').textContent;
+                const productPrice = card.querySelector('.product-price').textContent;
+                const priceValue = parseInt(productPrice.replace('₹', ''));
+
+                addToCart(productName, priceValue);
+                showToast('Added to cart!');
+
+                // Animate product image to cart
+                const productImage = card.querySelector('.product-image');
+                const rect = productImage.getBoundingClientRect();
+                const cartRect = cartBtn.getBoundingClientRect();
+
+                animateToCart(rect.left, rect.top, cartRect.left, cartRect.top);
+            });
+
+            wishlistBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                wishlistBtn.classList.toggle('active');
+                const productName = card.querySelector('.product-name').textContent;
+                toggleWishlist(productName);
+                showToast(wishlistBtn.classList.contains('active') ? 'Added to wishlist!' : 'Removed from wishlist!');
+            });
+        });
+
+        function addToCart(name, price) {
+            const existingItem = appState.cart.find(item => item.name === name);
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                appState.cart.push({ name, price, quantity: 1 });
+            }
+            updateCart();
+        }
+
+        function toggleWishlist(name) {
+            const index = appState.wishlist.indexOf(name);
+            if (index > -1) {
+                appState.wishlist.splice(index, 1);
+            } else {
+                appState.wishlist.push(name);
+            }
+        }
+
+        function updateCart() {
+            const badge = document.getElementById('cartBadge');
+            const itemsContainer = document.getElementById('cartItems');
+            const subtotalElement = document.getElementById('cartSubtotal');
+
+            const totalItems = appState.cart.reduce((sum, item) => sum + item.quantity, 0);
+            badge.textContent = totalItems;
+
+            let total = 0;
+            let html = '';
+
+            if (appState.cart.length === 0) {
+                html = '<p style="color: #999; text-align: center; padding: 2rem;">Your cart is empty</p>';
+            } else {
+                appState.cart.forEach((item, index) => {
+                    total += item.price * item.quantity;
+                    html += `
+                        <div class="cart-item">
+                            <div class="cart-item-image"></div>
+                            <div class="cart-item-info">
+                                <div class="cart-item-name">${item.name}</div>
+                                <div class="cart-item-price">₹${item.price}</div>
+                                <div class="quantity-stepper">
+                                    <button onclick="decrementCart(${index})">−</button>
+                                    <div class="quantity-display">${item.quantity}</div>
+                                    <button onclick="incrementCart(${index})">+</button>
+                                </div>
+                                <div class="cart-item-remove" onclick="removeFromCart(${index})">Remove</div>
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+
+            itemsContainer.innerHTML = html;
+            subtotalElement.textContent = '₹' + total;
+            appState.cartTotal = total;
+        }
+
+        window.incrementCart = function(index) {
+            appState.cart[index].quantity += 1;
+            updateCart();
+        };
+
+        window.decrementCart = function(index) {
+            if (appState.cart[index].quantity > 1) {
+                appState.cart[index].quantity -= 1;
+            }
+            updateCart();
+        };
+
+        window.removeFromCart = function(index) {
+            appState.cart.splice(index, 1);
+            updateCart();
+        };
+
+        // ===== TOAST NOTIFICATIONS =====
+        function showToast(message) {
+            const toast = document.createElement('div');
+            toast.className = 'toast';
+            toast.textContent = message;
+            document.body.appendChild(toast);
+
+            setTimeout(() => {
+                toast.remove();
+            }, 3000);
+        }
+
+        // ===== ANIMATE TO CART =====
+        function animateToCart(fromX, fromY, toX, toY) {
+            const element = document.createElement('div');
+            element.style.cssText = `
+                position: fixed;
+                width: 60px;
+                height: 60px;
+                background: linear-gradient(135deg, #5a3828, #3a2518);
+                border-radius: 12px;
+                left: ${fromX}px;
+                top: ${fromY}px;
+                z-index: 10000;
+                pointer-events: none;
+            `;
+            document.body.appendChild(element);
+
+            const duration = 500;
+            const startTime = Date.now();
+            const startX = fromX;
+            const startY = fromY;
+
+            function animate() {
+                const elapsed = Date.now() - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+
+                const easeProgress = 1 - Math.pow(1 - progress, 3); // easeInOutCubic
+
+                element.style.left = (startX + (toX - startX) * easeProgress) + 'px';
+                element.style.top = (startY + (toY - startY) * easeProgress) + 'px';
+                element.style.opacity = 1 - progress * 0.5;
+                element.style.transform = `scale(${1 - progress * 0.5})`;
+
+                if (progress < 1) {
+                    requestAnimationFrame(animate);
+                } else {
+                    element.remove();
+                }
+            }
+
+            animate();
+        }
+
+        // ===== INITIALIZATION =====
+        createParticles();
+    </script>
+</body>
+</html>
